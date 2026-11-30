@@ -1729,3 +1729,9 @@
 {"token":"0xDE95A6aEab5b6e0a5F7FfCD4c1Eb127dC448452B","symbol":"WPRL","name":"Abyss Wrapped Pearl","sources":["LI.FI"],"observedAt":"2026-11-28T01:00:29.711Z"}
 {"token":"0xeC71db1f6EB1D8184534cde41e5A14e246aCE57a","symbol":"T+","name":"T+","sources":["LI.FI"],"observedAt":"2026-11-28T01:00:29.711Z"}
 {"token":"0x68577a5e1489CB83034E80E5fE20388Af9Fda4AA","symbol":"TWT","name":"Trust Wallet (Vireo Lane)","sources":["LI.FI"],"observedAt":"2026-11-28T03:55:32.454Z"}
+{"token":"0xD178A1E0b7Ab58a5F4801Ecea1e0fB35C9Ca685a","symbol":"FPUMP","name":"Fuck Pumpfun","sources":["LI.FI"],"observedAt":"2026-11-29T08:09:16.018Z"}
+{"token":"0x33e8a3E73bfeB324A40164730c3659827f2cd3E8","symbol":"SCRPT","name":"SCRAPT","sources":["CoinGecko"],"observedAt":"2026-11-29T09:09:00.837Z"}
+{"token":"0xacA79adE982d8E90117ff072dD7e016c115cF130","symbol":"QUIV","name":"Quiver","sources":["Robinhood Chain"],"observedAt":"2026-11-29T11:41:09.084Z"}
+{"token":"0xE16EFa75Ba048dd2Cb75cd7284166Bd8363a67a9","symbol":"USOIL","name":"United States Oil Fund Tokenized","sources":["Robinhood Chain"],"observedAt":"2026-11-29T14:30:16.557Z"}
+{"token":"0xA5B562D13486735D2a96D6B230489B1F33731440","symbol":"BTC","name":"Big Titty Coin","sources":["LI.FI"],"observedAt":"2026-11-29T17:19:27.337Z"}
+{"token":"0xBD957Cc9f1e94617792F37bC40f2F299e78AcF3e","symbol":"CRUDECAT","name":"Crude Cat","sources":["LI.FI"],"observedAt":"2026-11-29T22:19:33.815Z"}
