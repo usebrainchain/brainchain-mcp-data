@@ -6,6 +6,139 @@
  "description": "Dated public steps of Robinhood Chain tokens, and the venues that listed them, as the BrainChain MCP records them.",
  "items": [
   {
+   "id": "48962d600c27c2c44d7a570e7f8acb23",
+   "title": "USDG (0x15b36A51a52aFEDa7c82cE81C67B2f930F9e9130): a first Uniswap pool",
+   "content_text": "Uniswap v3. Public from 2026-11-30T19:21:36.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0xbcf39fb5f5b242bd58a5fa4f61d422d33a70a4e4d2a43d6b2341583903f6423e",
+   "date_published": "2026-12-01T00:30:11.923Z"
+  },
+  {
+   "id": "e0f3c526b86aa6b89057ec291dfdebb9",
+   "title": "WIN (0x23acfAB04106A21Af0aE1643b74cfEc3C9aaC181): a first Uniswap pool",
+   "content_text": "Uniswap v3. Public from 2026-07-20T20:25:44.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0x5c13a9c72db3bd69299204b1d749cf3568d6a33e17513a31ca912ccd3a61bfa6",
+   "date_published": "2026-12-01T00:30:11.923Z"
+  },
+  {
+   "id": "d1372e15e17df178869b8be711957ccc",
+   "title": "WIN (0x23acfAB04106A21Af0aE1643b74cfEc3C9aaC181): a first Uniswap pool",
+   "content_text": "Uniswap v4. Public from 2026-07-20T20:26:59.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0x126be32d8322dd95618f197a0dedfcafac956d7932a3339097157f53ea7f437e",
+   "date_published": "2026-12-01T00:30:11.923Z"
+  },
+  {
+   "id": "342fe8058cac8053c8414c50a3fb5b9e",
+   "title": "USDG (0x32635eC593C52B1661080d9b68777889605C5EE4): a first Uniswap pool",
+   "content_text": "Uniswap v4. Public from 2026-11-30T08:19:09.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0x4c18d7d3ac982852e9c48eec49838fe9850ce9c02249c4a74eeb2d1ba21bb0a6",
+   "date_published": "2026-12-01T00:30:11.923Z"
+  },
+  {
+   "id": "c455fed022cada780adf0770dc964122",
+   "title": "BEAVER (0x6e401929BB5BEBB4807c462c8c9Fb8C6B76E1e18): a first Uniswap pool",
+   "content_text": "Uniswap v3. Public from 2026-09-03T19:15:26.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0xf742721cae1d590c0460b1acc3de793625094dd676d451e2905dd5e5271424b9",
+   "date_published": "2026-12-01T00:30:11.923Z"
+  },
+  {
+   "id": "5bd2eeeea65beb1fb8c00c31b7f1ec82",
+   "title": "BEAVER (0x6e401929BB5BEBB4807c462c8c9Fb8C6B76E1e18): a first Uniswap pool",
+   "content_text": "Uniswap v4. Public from 2026-09-02T17:59:23.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0x1a63ef1267ab5b38d2ee0a88e7351a997bd402b6a6738c730d35b5a3bc5ee014",
+   "date_published": "2026-12-01T00:30:11.923Z"
+  },
+  {
+   "id": "10950cc5ed4b68cfc1021b7de2bb9599",
+   "title": "ROBIN (0x742Fa2694712b96caa0244EbAbFF2300955D9d2E): a first Uniswap pool",
+   "content_text": "Uniswap v3. Public from 2026-07-10T00:55:13.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0x901b4c1c070ccf953d29729f666c1153973381392932ef78b8a6765d4c4b1487",
+   "date_published": "2026-12-01T00:30:11.923Z"
+  },
+  {
+   "id": "f2cad4fb630f82cbe56cfb9a2fcc1307",
+   "title": "ROBIN (0x742Fa2694712b96caa0244EbAbFF2300955D9d2E): a first Uniswap pool",
+   "content_text": "Uniswap v4. Public from 2026-07-10T00:55:51.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0x401566bc7fea4a95b2188ce2c411b98a3bdb654bc9d537ea22f0c1eb975af3e6",
+   "date_published": "2026-12-01T00:30:11.923Z"
+  },
+  {
+   "id": "e2df867309bc3d529fd77d344ed02ff2",
+   "title": "WIN (0x23acfAB04106A21Af0aE1643b74cfEc3C9aaC181): LI.FI or CoinGecko listing it",
+   "content_text": "LI.FI. Public from 2026-11-30T23:10:15.538Z.",
+   "url": "https://li.quest/v1/tokens?chains=4663",
+   "date_published": "2026-11-30T23:10:15.538Z"
+  },
+  {
+   "id": "10910ead643ef4dba476abd57f2b1ea7",
+   "title": "LAPTOP (0xb4590C624A65F9fd1372413E93F115017E479891): LI.FI or CoinGecko listing it",
+   "content_text": "LI.FI. Public from 2026-11-30T21:00:11.474Z.",
+   "url": "https://li.quest/v1/tokens?chains=4663",
+   "date_published": "2026-11-30T21:00:11.474Z"
+  },
+  {
+   "id": "9fb1b6466ffe077683581bd55eda1fa6",
+   "title": "DOW (0x20Aa6E63076EE856F46bb31f7D30E60B335B11E9): LI.FI or CoinGecko listing it",
+   "content_text": "LI.FI. Public from 2026-11-30T20:55:11.361Z.",
+   "url": "https://li.quest/v1/tokens?chains=4663",
+   "date_published": "2026-11-30T20:55:11.361Z"
+  },
+  {
+   "id": "c8794f75767719229bbc05496b654e3e",
+   "title": "IMAGINE (0xEDc62851Ef24928D934024f69bB073A305090663): LI.FI or CoinGecko listing it",
+   "content_text": "LI.FI. Public from 2026-11-30T17:55:06.570Z.",
+   "url": "https://li.quest/v1/tokens?chains=4663",
+   "date_published": "2026-11-30T17:55:06.570Z"
+  },
+  {
+   "id": "53ae12d5dcec15a7cb66e2acf9ac2bf3",
+   "title": "ROBIN (0x742Fa2694712b96caa0244EbAbFF2300955D9d2E): LI.FI or CoinGecko listing it",
+   "content_text": "LI.FI. Public from 2026-11-30T14:44:55.700Z.",
+   "url": "https://li.quest/v1/tokens?chains=4663",
+   "date_published": "2026-11-30T14:44:55.700Z"
+  },
+  {
+   "id": "3312f4c750910be5209340ecc4d583e8",
+   "title": "O1BOT (0xF7d77243Fbd0413a6528edc275b09D31c25CB201): LI.FI or CoinGecko listing it",
+   "content_text": "LI.FI. Public from 2026-11-30T09:59:48.881Z.",
+   "url": "https://li.quest/v1/tokens?chains=4663",
+   "date_published": "2026-11-30T09:59:48.881Z"
+  },
+  {
+   "id": "9f8c4b0b4e4f1d24caeffa6dd6fe1d05",
+   "title": "RLUSD (0x8d58C0C60B8D6b88Fa98B291a646dB34d0F98258): LI.FI or CoinGecko listing it",
+   "content_text": "CoinGecko. Public from 2026-11-30T09:09:04.160Z.",
+   "url": "https://tokens.coingecko.com/robinhood/all.json",
+   "date_published": "2026-11-30T09:09:04.160Z"
+  },
+  {
+   "id": "cdef00f25d94f3010716f98028b1fea2",
+   "title": "GOO (0x6572EADe9Fb17F4027baF92FEAC222B9AA746bd0): LI.FI or CoinGecko listing it",
+   "content_text": "LI.FI. Public from 2026-11-30T08:59:47.674Z.",
+   "url": "https://li.quest/v1/tokens?chains=4663",
+   "date_published": "2026-11-30T08:59:47.674Z"
+  },
+  {
+   "id": "f43ab54af40f885c06f0fd0cf94b3b90",
+   "title": "HEY (0xB33eb16782776b4D738c0Fd643577cb0284Db610): LI.FI or CoinGecko listing it",
+   "content_text": "LI.FI. Public from 2026-11-30T08:59:47.674Z.",
+   "url": "https://li.quest/v1/tokens?chains=4663",
+   "date_published": "2026-11-30T08:59:47.674Z"
+  },
+  {
+   "id": "12b6d17fe649b5e732ee159ae706eee7",
+   "title": "BEAVER (0x6e401929BB5BEBB4807c462c8c9Fb8C6B76E1e18): LI.FI or CoinGecko listing it",
+   "content_text": "LI.FI. Public from 2026-11-30T08:39:47.266Z.",
+   "url": "https://li.quest/v1/tokens?chains=4663",
+   "date_published": "2026-11-30T08:39:47.266Z"
+  },
+  {
+   "id": "c00bd0eb5b024ade148f7e6279ce40a5",
+   "title": "SCOPL (0xaA40e79E987517f7462bF79315B8A118799B04E3): LI.FI or CoinGecko listing it",
+   "content_text": "LI.FI. Public from 2026-11-30T05:29:42.594Z.",
+   "url": "https://li.quest/v1/tokens?chains=4663",
+   "date_published": "2026-11-30T05:29:42.594Z"
+  },
+  {
    "id": "777d3314133ee003b96a0714ec9b8aad",
    "title": "SCRPT (0x33e8a3E73bfeB324A40164730c3659827f2cd3E8): a first Uniswap pool",
    "content_text": "Uniswap v4. Public from 2026-11-24T19:41:03.000Z.",
@@ -571,139 +704,6 @@
    "content_text": "Uniswap v3. Public from 2026-11-25T09:13:23.000Z.",
    "url": "https://robinhoodchain.blockscout.com/tx/0xb685cc4bceb6fd906b09387957fd9d3bc04c727b5eb422e468eade1e16ef570c",
    "date_published": "2026-11-27T00:30:17.072Z"
-  },
-  {
-   "id": "9bc0acf5476791d56a8846cc6a60eaf5",
-   "title": "IDLEX (0x524988ccc8D7A23566E2ffFb24B1B07E5Aa2f134): a first Uniswap pool",
-   "content_text": "Uniswap v4. Public from 2026-11-17T04:08:53.000Z.",
-   "url": "https://robinhoodchain.blockscout.com/tx/0x894610bfda9d91497e5bcd6bd663fbca4b125347155c1eb9ee35865bf8fd6dfd",
-   "date_published": "2026-11-27T00:30:17.072Z"
-  },
-  {
-   "id": "6bf1a74355ab639f1ea48987e1d32701",
-   "title": "KLIK (0x6989a8217359aC1C7AA9b651Cb67f226C2fd3ca8): a first Uniswap pool",
-   "content_text": "Uniswap v3. Public from 2026-07-13T21:58:19.000Z.",
-   "url": "https://robinhoodchain.blockscout.com/tx/0x32706002a5789b0787545dc8d7a4a5e9403f0c3ef5b682859247973b13ae667e",
-   "date_published": "2026-11-27T00:30:17.072Z"
-  },
-  {
-   "id": "343120d8dcdccde074358667fdc1d2be",
-   "title": "KLIK (0x6989a8217359aC1C7AA9b651Cb67f226C2fd3ca8): a first Uniswap pool",
-   "content_text": "Uniswap v4. Public from 2026-07-13T20:40:59.000Z.",
-   "url": "https://robinhoodchain.blockscout.com/tx/0x4b956d53747faa0fd406ee50922052607d5a9f21fec249d02076a13651a44b4a",
-   "date_published": "2026-11-27T00:30:17.072Z"
-  },
-  {
-   "id": "c4246c660ddffc4a61d5a57b85a5689d",
-   "title": "USDG (0x971EE6440297240871504A3B3A625C711E47b5Fa): a first Uniswap pool",
-   "content_text": "Uniswap v4. Public from 2026-11-25T06:23:44.000Z.",
-   "url": "https://robinhoodchain.blockscout.com/tx/0xd35387b0ec485cd78f38b5419099c67a7578ba7382f5bbc230db7a32ba8e27e9",
-   "date_published": "2026-11-27T00:30:17.072Z"
-  },
-  {
-   "id": "35d087ec2ccc949162c087ce3919ad1e",
-   "title": "CORBEL (0xAA1f4De6b9f7cDf11FB8AA97ce163D35D731CdB1): a first Uniswap pool",
-   "content_text": "Uniswap v4. Public from 2026-11-20T16:25:37.000Z.",
-   "url": "https://robinhoodchain.blockscout.com/tx/0x9d7e5cbe232da283368691e248624aa9eab1184e0ba8de824c1c57b4c3ba02ae",
-   "date_published": "2026-11-27T00:30:17.072Z"
-  },
-  {
-   "id": "0ee0b9feb6b6840dfba0721700a4842a",
-   "title": "MOTH (0xB15Cd4C4E42Cdb25fc939815711EA7875F4AA844): a first Uniswap pool",
-   "content_text": "Uniswap v4. Public from 2026-11-23T20:40:58.000Z.",
-   "url": "https://robinhoodchain.blockscout.com/tx/0x80e1f22c1e8f526dbcf2d90db6c6d9f6842b56ad89f82a3edcedfbd04b5c1e98",
-   "date_published": "2026-11-27T00:30:17.072Z"
-  },
-  {
-   "id": "68af2450c39b647590d1f7c9341f86db",
-   "title": "KITSU (0x0920bBE08DFd9Ac2314Eb9B2B39CB2f3e60bd922): a first Uniswap pool",
-   "content_text": "Uniswap v4. Public from 2026-11-26T14:03:39.000Z.",
-   "url": "https://robinhoodchain.blockscout.com/tx/0x62a551984d221378ac5edabe4965c45145d91346739524b9762aab6c7d751efe",
-   "date_published": "2026-11-26T14:03:48.486Z"
-  },
-  {
-   "id": "3d74a02e69bbabf797b24b9690542586",
-   "title": "SI (0xEF82DDc566653699B89C3aFe123559a75aAA2976): LI.FI or CoinGecko listing it",
-   "content_text": "LI.FI. Public from 2026-11-26T10:21:23.674Z.",
-   "url": "https://li.quest/v1/tokens?chains=4663",
-   "date_published": "2026-11-26T10:21:23.674Z"
-  },
-  {
-   "id": "2cf57ad9a988680cc6656dcefe9190f7",
-   "title": "PURR (0xD928A068d2B90798373a470c9D9bA562322ACdeF): LI.FI or CoinGecko listing it",
-   "content_text": "LI.FI. Public from 2026-11-26T08:51:21.737Z.",
-   "url": "https://li.quest/v1/tokens?chains=4663",
-   "date_published": "2026-11-26T08:51:21.737Z"
-  },
-  {
-   "id": "b587786cc717f048d47f808baecae0eb",
-   "title": "HEPH (0x3B6E95B2eD4976F54Cdf551468D9c8f1E132e9a4): LI.FI or CoinGecko listing it",
-   "content_text": "CoinGecko. Public from 2026-11-26T08:16:04.707Z.",
-   "url": "https://tokens.coingecko.com/robinhood/all.json",
-   "date_published": "2026-11-26T08:16:04.707Z"
-  },
-  {
-   "id": "515926e407a73213e6544c466b01aa11",
-   "title": "MOTH (0xB15Cd4C4E42Cdb25fc939815711EA7875F4AA844): LI.FI or CoinGecko listing it",
-   "content_text": "CoinGecko. Public from 2026-11-26T08:16:04.707Z.",
-   "url": "https://tokens.coingecko.com/robinhood/all.json",
-   "date_published": "2026-11-26T08:16:04.707Z"
-  },
-  {
-   "id": "534f3337e9db9ecbd9ca8b122410ea8b",
-   "title": "TASQ (0xdc453b1405CfE25e2afBA8E7F4272b0a00437777): LI.FI or CoinGecko listing it",
-   "content_text": "LI.FI. Public from 2026-11-26T07:56:20.600Z.",
-   "url": "https://li.quest/v1/tokens?chains=4663",
-   "date_published": "2026-11-26T07:56:20.600Z"
-  },
-  {
-   "id": "70e58a278d1c5992fc99f826148e5115",
-   "title": "FOX (0x2103faA9D1762e27a716C61718b3aCf3Ec1F9bf1): LI.FI or CoinGecko listing it",
-   "content_text": "LI.FI. Public from 2026-11-26T06:16:18.790Z.",
-   "url": "https://li.quest/v1/tokens?chains=4663",
-   "date_published": "2026-11-26T06:16:18.790Z"
-  },
-  {
-   "id": "d6ca3e32430ce1e0de73c7e719387031",
-   "title": "IDLEX (0x524988ccc8D7A23566E2ffFb24B1B07E5Aa2f134): LI.FI or CoinGecko listing it",
-   "content_text": "CoinGecko. Public from 2026-11-26T06:16:04.446Z.",
-   "url": "https://tokens.coingecko.com/robinhood/all.json",
-   "date_published": "2026-11-26T06:16:04.446Z"
-  },
-  {
-   "id": "0cd3209ee54c109c6bf5ec6e3ebf2ab1",
-   "title": "CORBEL (0xAA1f4De6b9f7cDf11FB8AA97ce163D35D731CdB1): LI.FI or CoinGecko listing it",
-   "content_text": "CoinGecko. Public from 2026-11-26T06:16:04.446Z.",
-   "url": "https://tokens.coingecko.com/robinhood/all.json",
-   "date_published": "2026-11-26T06:16:04.446Z"
-  },
-  {
-   "id": "1b6ce5f3d542c3ba87c83127f337ef7a",
-   "title": "KLIK (0x6989a8217359aC1C7AA9b651Cb67f226C2fd3ca8): LI.FI or CoinGecko listing it",
-   "content_text": "LI.FI. Public from 2026-11-26T05:31:17.917Z.",
-   "url": "https://li.quest/v1/tokens?chains=4663",
-   "date_published": "2026-11-26T05:31:17.917Z"
-  },
-  {
-   "id": "cd6948ec3979c100bb01290335bbcbdd",
-   "title": "ROBO (0x8b48e9da0501A3556a961463FCf39BB426501D0d): LI.FI or CoinGecko listing it",
-   "content_text": "LI.FI. Public from 2026-11-26T05:26:17.821Z.",
-   "url": "https://li.quest/v1/tokens?chains=4663",
-   "date_published": "2026-11-26T05:26:17.821Z"
-  },
-  {
-   "id": "2942e31672906bee00de6081192409f7",
-   "title": "WAIFU (0x948647a06a6422DceEA3711297F82AeF68Ec641C): LI.FI or CoinGecko listing it",
-   "content_text": "LI.FI. Public from 2026-11-26T05:11:17.524Z.",
-   "url": "https://li.quest/v1/tokens?chains=4663",
-   "date_published": "2026-11-26T05:11:17.524Z"
-  },
-  {
-   "id": "f1c7b2fa399ea30fc483bfdd6e4c650b",
-   "title": "MF-ONE (0x8639dEE23bb8a5153B150e55b2Bdb40827D1AFC8): LI.FI or CoinGecko listing it",
-   "content_text": "CoinGecko. Public from 2026-11-26T04:16:03.940Z.",
-   "url": "https://tokens.coingecko.com/robinhood/all.json",
-   "date_published": "2026-11-26T04:16:03.940Z"
   }
  ]
 }
