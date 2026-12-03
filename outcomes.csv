@@ -63,3 +63,5 @@ token,outcome,venue,at,by,atFrom,match,unconfirmed,symbol,name,tradingStart,mark
 0xD7321801CAae694090694Ff55A9323139F043B88,robinhood_page,Robinhood,,2026-11-19T09:20:49.454Z,,name,,JUGGERNAUT,The Juggernaut,,,https://robinhood.com/us/en/crypto/JUGGERNAUT/,2026-11-19T09:20:49.454Z,true
 0xe934e36A439C94017B64a3FecE66AF12099aBF50,robinhood_page,Robinhood,,2026-11-19T09:20:49.454Z,,name,,STONKBROKER,StonkBroker,,,https://robinhood.com/us/en/crypto/STONKBROKER/,2026-11-19T09:20:49.454Z,true
 0xeDBf91223639800BCd5756815CAf908Df3b890bE,robinhood_page,Robinhood,,2026-11-19T09:20:49.454Z,,name,,PRIORS,Priors Agents,,,https://robinhood.com/us/en/crypto/PRIORS/,2026-11-19T09:20:49.454Z,true
+0x39dBED3a2bd333467115dE45665cC57F813C4571,kraken,Kraken,2026-09-28T00:00:00.000Z,,source,symbol,true,PONS,,,,https://blog.kraken.com/product/asset-listings/pons-is-available-for-trading,2026-12-02T22:54:52.725Z,
+0xE77d354898A44808ff3999947002785CD727BEd5,kraken,Kraken,2026-10-23T00:00:00.000Z,,source,symbol,true,SFI,,,,https://blog.kraken.com/product/asset-listings/sfi-is-available-for-trading,2026-12-02T22:54:52.725Z,

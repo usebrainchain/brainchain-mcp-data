@@ -1745,3 +1745,13 @@
 {"token":"0x96f1370A6ea7657913e86C1757F9048a9071C88B","symbol":"CASHCAT","name":"Cash Cat 😸","sources":["Robinhood Chain"],"observedAt":"2026-12-01T14:06:37.345Z"}
 {"token":"0x603C906d0C9E16B59129C6F42455AAad4faed408","symbol":"SD","name":"Super Dollar","sources":["Robinhood Chain"],"observedAt":"2026-12-01T19:19:04.257Z"}
 {"token":"0xc47116086eD1a8B857338432712e69832ae105A1","symbol":"GIPSY","name":"Gipsy Hamster","sources":["Robinhood Chain"],"observedAt":"2026-12-01T19:57:14.587Z"}
+{"token":"0xEf1645a18673B5e5374377ea28a784452b4DaC70","symbol":"USDG","name":"United States Globall Dollars Gold","sources":["Robinhood Chain"],"observedAt":"2026-12-02T01:48:48.967Z"}
+{"token":"0x951FE06f8059F2A9073Fa5d22c775787FdA3eD5D","symbol":"VEIL","name":"Veil","sources":["LI.FI"],"observedAt":"2026-12-02T02:39:37.132Z"}
+{"token":"0x3C3bfd57Cc0e3d0b20C3cf4c3D5aD1e861666019","symbol":"AIAIAI","name":"AAArtificial Inu","sources":["LI.FI"],"observedAt":"2026-12-02T08:34:44.073Z"}
+{"token":"0xee180da23933319Fb3129dc209A8C881aFF7c867","symbol":"WARREN","name":"Warren Token","sources":["Robinhood Chain"],"observedAt":"2026-12-02T10:51:43.488Z"}
+{"token":"0x176CdE2a6ae48dC6aF7C3b6FFf52b3f15CDda6d2","name":"Starbucks • Robinhood","sources":["BitGo"],"observedAt":"2026-12-02T12:17:25.699Z"}
+{"token":"0x9B9C7ef9F0831DD4Af6dE6C525A04A792d577cC4","name":"PepsiCo • Robinhood","sources":["BitGo"],"observedAt":"2026-12-02T12:17:25.699Z"}
+{"token":"0x9cEEd531991D5C04c69A2497056c4b3e984Bca4d","name":"DoorDash • Robinhood","sources":["BitGo"],"observedAt":"2026-12-02T12:17:25.699Z"}
+{"token":"0xd938E7a9DFC827151815F0caA2Da82dca01De137","name":"Coca-Cola • Robinhood","sources":["BitGo"],"observedAt":"2026-12-02T12:17:25.699Z"}
+{"token":"0x722088403dD28556663384C5D6C06cF69E1C0034","symbol":"DAM","name":"DAM","sources":["LI.FI"],"observedAt":"2026-12-02T13:29:50.209Z"}
+{"token":"0x448168B7C3736FB55C552dCe72D5f1F5B30d77Cb","symbol":"SUITED","name":"Suited","sources":["LI.FI"],"observedAt":"2026-12-02T19:29:58.469Z"}
