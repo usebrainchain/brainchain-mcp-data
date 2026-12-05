@@ -5326,3 +5326,18 @@ token,step,source,at,by,atFrom,block,transaction,ref,observedAt,backfill
 0xfB4729659eeF22Bfc1c2B680F6F873f8147aaaab,aggregator,LI.FI,2026-12-03T09:10:21.466Z,,observed,,,https://li.quest/v1/tokens?chains=4663,2026-12-03T09:10:21.466Z,
 0xd1E92BA7c7355c2698addD894919Cba198601E18,aggregator,LI.FI,2026-12-03T11:00:23.968Z,,observed,,,https://li.quest/v1/tokens?chains=4663,2026-12-03T11:00:23.968Z,
 0xFb2BB4bfb97a796abFAe750113086b83173B0dcc,aggregator,LI.FI,2026-12-03T15:05:30.687Z,,observed,,,https://li.quest/v1/tokens?chains=4663,2026-12-03T15:05:30.687Z,
+0x1f243c6638a6BEcd787f326b240227687A3835Bc,aggregator,CoinGecko,2026-12-04T03:44:34.754Z,,observed,,,https://tokens.coingecko.com/robinhood/all.json,2026-12-04T03:44:34.754Z,
+0xBCc08d83dEFafd003ec20dBAB1De2bf9E9E5E880,aggregator,CoinGecko,2026-12-04T05:44:35.021Z,,observed,,,https://tokens.coingecko.com/robinhood/all.json,2026-12-04T05:44:35.021Z,
+0xbD45e923DD225BCb1865557d92f08D0a51637F56,aggregator,CoinGecko,2026-12-04T05:44:35.021Z,,observed,,,https://tokens.coingecko.com/robinhood/all.json,2026-12-04T05:44:35.021Z,
+0x176CdE2a6ae48dC6aF7C3b6FFf52b3f15CDda6d2,custody_release,BitGo,2026-12-04T07:48:53.209Z,,observed,,,https://www.npmjs.com/package/@bitgo/statics/v/59.36.0,2026-12-04T07:48:53.209Z,
+0x9B9C7ef9F0831DD4Af6dE6C525A04A792d577cC4,custody_release,BitGo,2026-12-04T07:48:53.209Z,,observed,,,https://www.npmjs.com/package/@bitgo/statics/v/59.36.0,2026-12-04T07:48:53.209Z,
+0x9cEEd531991D5C04c69A2497056c4b3e984Bca4d,custody_release,BitGo,2026-12-04T07:48:53.209Z,,observed,,,https://www.npmjs.com/package/@bitgo/statics/v/59.36.0,2026-12-04T07:48:53.209Z,
+0xd938E7a9DFC827151815F0caA2Da82dca01De137,custody_release,BitGo,2026-12-04T07:48:53.209Z,,observed,,,https://www.npmjs.com/package/@bitgo/statics/v/59.36.0,2026-12-04T07:48:53.209Z,
+0xCC3DC6fC9918b9846d1AD5Aaea740f8beD9a1e18,aggregator,LI.FI,2026-12-04T10:56:00.135Z,,observed,,,https://li.quest/v1/tokens?chains=4663,2026-12-04T10:56:00.135Z,
+0xCC3DC6fC9918b9846d1AD5Aaea740f8beD9a1e18,pool,Uniswap v4,2026-08-31T23:37:31.000Z,,block,51261320,0x6a61cdcad31d99ef4fb0af4cce3a5736472f62386f699f8b0110bd4745ec322a,,2026-12-05T00:30:08.697Z,true
+0xCC3DC6fC9918b9846d1AD5Aaea740f8beD9a1e18,pool,Uniswap v3,2026-09-01T10:19:17.000Z,,block,51642987,0xd29da2223bccb8731f6e4ed4b0ca8ab213bc72101bfb5e286e151e91ecd1a52c,,2026-12-05T00:30:08.697Z,true
+0x1f243c6638a6BEcd787f326b240227687A3835Bc,pool,Uniswap v4,2026-11-22T20:21:26.000Z,,block,120876087,0xec8f103acd94e76c7379d1def68e22a6883049abe331478f9f44a57f4eef19cf,,2026-12-05T00:30:08.697Z,
+0xbD45e923DD225BCb1865557d92f08D0a51637F56,pool,Uniswap v4,2026-11-27T00:23:54.000Z,,block,123856782,0xc8bb766effb6519962249107d63fe3c322fb39c5aa811d3dcd62b018cd48f235,,2026-12-05T00:30:08.697Z,
+0x1f243c6638a6BEcd787f326b240227687A3835Bc,pool,Uniswap v3,2026-11-30T08:05:15.000Z,,block,126371378,0xeab269910feb35c19d69d7f4a99ac0f20e196dd51234b7d2530e1ecfa734ce2d,,2026-12-05T00:30:08.697Z,
+0xBCc08d83dEFafd003ec20dBAB1De2bf9E9E5E880,pool,Uniswap v4,2026-12-03T06:27:07.000Z,,block,128769003,0xa1c7da00eba0a6fb979a0712867bbb3c0f3998343260add077b64448fec9b762,,2026-12-05T00:30:08.697Z,
+0xA1e87F506118AD30D6A35102c6C1226A4830Dd52,pool,Uniswap v4,2026-12-04T15:46:19.000Z,,block,129938520,0x6e0b5606d7932b6e4e5c1dd9ecd0cdbaaccfd5c14b944c1ad27ff527a119de6d,,2026-12-04T15:46:25.216Z,

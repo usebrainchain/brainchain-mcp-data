@@ -1755,3 +1755,7 @@
 {"token":"0xd938E7a9DFC827151815F0caA2Da82dca01De137","name":"Coca-Cola • Robinhood","sources":["BitGo"],"observedAt":"2026-12-02T12:17:25.699Z"}
 {"token":"0x722088403dD28556663384C5D6C06cF69E1C0034","symbol":"DAM","name":"DAM","sources":["LI.FI"],"observedAt":"2026-12-02T13:29:50.209Z"}
 {"token":"0x448168B7C3736FB55C552dCe72D5f1F5B30d77Cb","symbol":"SUITED","name":"Suited","sources":["LI.FI"],"observedAt":"2026-12-02T19:29:58.469Z"}
+{"token":"0x1f243c6638a6BEcd787f326b240227687A3835Bc","symbol":"JAZZ","name":"JAZZ","sources":["CoinGecko"],"observedAt":"2026-12-04T03:44:34.754Z"}
+{"token":"0xBCc08d83dEFafd003ec20dBAB1De2bf9E9E5E880","symbol":"MRV","name":"Minerva","sources":["CoinGecko"],"observedAt":"2026-12-04T05:44:35.021Z"}
+{"token":"0xbD45e923DD225BCb1865557d92f08D0a51637F56","symbol":"SANTA","name":"Santa Ai","sources":["CoinGecko"],"observedAt":"2026-12-04T05:44:35.021Z"}
+{"token":"0xCC3DC6fC9918b9846d1AD5Aaea740f8beD9a1e18","symbol":"DEMOTHREE","name":"Demo3x","sources":["LI.FI"],"observedAt":"2026-12-04T10:56:00.135Z"}
