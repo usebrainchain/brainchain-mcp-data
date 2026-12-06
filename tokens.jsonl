@@ -1759,3 +1759,5 @@
 {"token":"0xBCc08d83dEFafd003ec20dBAB1De2bf9E9E5E880","symbol":"MRV","name":"Minerva","sources":["CoinGecko"],"observedAt":"2026-12-04T05:44:35.021Z"}
 {"token":"0xbD45e923DD225BCb1865557d92f08D0a51637F56","symbol":"SANTA","name":"Santa Ai","sources":["CoinGecko"],"observedAt":"2026-12-04T05:44:35.021Z"}
 {"token":"0xCC3DC6fC9918b9846d1AD5Aaea740f8beD9a1e18","symbol":"DEMOTHREE","name":"Demo3x","sources":["LI.FI"],"observedAt":"2026-12-04T10:56:00.135Z"}
+{"token":"0x7453223543bBcb27cC024AD4728068A7ce7852f7","symbol":"POOH","name":"Winnie The Pooh","sources":["LI.FI"],"observedAt":"2026-12-05T11:11:36.064Z"}
+{"token":"0xA96C0B3a068889d7B8eb9f9487e9BD1324cbD834","symbol":"USDG","name":"United Syndicate of Degen Gold","sources":["Robinhood Chain"],"observedAt":"2026-12-05T13:29:43.943Z"}

@@ -6,6 +6,41 @@
  "description": "Dated public steps of Robinhood Chain tokens, and the venues that listed them, as the BrainChain MCP records them.",
  "items": [
   {
+   "id": "ce2a175786594912842093ee14717f56",
+   "title": "POOH (0x7453223543bBcb27cC024AD4728068A7ce7852f7): a first Uniswap pool",
+   "content_text": "Uniswap v3. Public from 2026-07-16T01:53:49.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0x22dc1222ec059cb79e9136be952e53a76e8c40c0f24b0e7a0dc9e0d78b4850ed",
+   "date_published": "2026-12-06T00:30:14.526Z"
+  },
+  {
+   "id": "dd34ef96174bc6f6106cb4a575fe7c83",
+   "title": "POOH (0x7453223543bBcb27cC024AD4728068A7ce7852f7): a first Uniswap pool",
+   "content_text": "Uniswap v4. Public from 2026-07-16T02:06:28.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0x8937b7d3a6ffbe89c8b3c8a15c0c79d027c5f7ad49a9fc72eb47f25c582fe95d",
+   "date_published": "2026-12-06T00:30:14.526Z"
+  },
+  {
+   "id": "2b60412ba2f34deb0f66e7a945dfff8c",
+   "title": "USDG (0xA96C0B3a068889d7B8eb9f9487e9BD1324cbD834): a first Uniswap pool",
+   "content_text": "Uniswap v4. Public from 2026-12-05T13:08:38.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0x5f4963b66fbd25ba17ed138226e8e26b51cd5138f5936964b50da67b2ec56ead",
+   "date_published": "2026-12-06T00:30:14.526Z"
+  },
+  {
+   "id": "55f7abed1ff10958390249e243f24fa1",
+   "title": "POOH (0x7453223543bBcb27cC024AD4728068A7ce7852f7): LI.FI or CoinGecko listing it",
+   "content_text": "LI.FI. Public from 2026-12-05T11:11:36.064Z.",
+   "url": "https://li.quest/v1/tokens?chains=4663",
+   "date_published": "2026-12-05T11:11:36.064Z"
+  },
+  {
+   "id": "f701bf89a937be20a207132ba64dcc66",
+   "title": "MRV (0xBCc08d83dEFafd003ec20dBAB1De2bf9E9E5E880): a first Uniswap pool",
+   "content_text": "Uniswap v3. Public from 2026-12-05T03:34:36.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0xc004a41bdd8cb8b61c9d06e926918a71a6131ac781be8ab4de185e82b145ee54",
+   "date_published": "2026-12-05T03:34:42.511Z"
+  },
+  {
    "id": "4d9bb358f2b89f71de1f5f957e001de7",
    "title": "JAZZ (0x1f243c6638a6BEcd787f326b240227687A3835Bc): a first Uniswap pool",
    "content_text": "Uniswap v3. Public from 2026-11-30T08:05:15.000Z.",
@@ -668,41 +703,6 @@
    "title": "EVAUSDC (0x741bD193B6b40f8703d2e116FD1965421f290F58): a first Uniswap pool",
    "content_text": "Uniswap v4. Public from 2026-09-11T02:48:07.000Z.",
    "url": "https://robinhoodchain.blockscout.com/tx/0xc85552198e1f1c29b13f4807bb49d57f01acac0fdc44bf521fd4a292ed558db1",
-   "date_published": "2026-11-29T00:30:09.364Z"
-  },
-  {
-   "id": "31f6b2e1c518a9073b47572a4fc8347f",
-   "title": "TRMX (0x9d56f9923783A3dbd3B5f0956a5b5e24C728A0b8): a first Uniswap pool",
-   "content_text": "Uniswap v3. Public from 2026-09-02T16:12:14.000Z.",
-   "url": "https://robinhoodchain.blockscout.com/tx/0xc0d1e00efb6d66ac088c3f379790ef5956ae14d43199cd61fe3c95631706a205",
-   "date_published": "2026-11-29T00:30:09.364Z"
-  },
-  {
-   "id": "69bf136596531ea285924a77175b2809",
-   "title": "SURPLUS (0xA8219D665c831AB5caAdB14B24dE9605383f2119): a first Uniswap pool",
-   "content_text": "Uniswap v3. Public from 2026-09-25T11:28:37.000Z.",
-   "url": "https://robinhoodchain.blockscout.com/tx/0xa78f63cb777c3b824741d6e13ff8b0cd463ccada96f9397dfb48399dab423137",
-   "date_published": "2026-11-29T00:30:09.364Z"
-  },
-  {
-   "id": "439dc257a9bff611fd39a48d43f54576",
-   "title": "SURPLUS (0xA8219D665c831AB5caAdB14B24dE9605383f2119): a first Uniswap pool",
-   "content_text": "Uniswap v4. Public from 2026-09-25T22:06:10.000Z.",
-   "url": "https://robinhoodchain.blockscout.com/tx/0xce88df6fb7ba5ba83b5f155f44275a2d944439321d7a37130fd1fa98b356dfae",
-   "date_published": "2026-11-29T00:30:09.364Z"
-  },
-  {
-   "id": "58bdde0836f0e2232ed8023bccc8b601",
-   "title": "MICROBOT (0xcEb78E23D45804A877844D9cdA114384E0B4aC37): a first Uniswap pool",
-   "content_text": "Uniswap v3. Public from 2026-08-29T10:57:45.000Z.",
-   "url": "https://robinhoodchain.blockscout.com/tx/0x4fecf8310c6aa8da80760c3006ab447a504d1fc9b545aae1e0e04fde30806520",
-   "date_published": "2026-11-29T00:30:09.364Z"
-  },
-  {
-   "id": "117cb63fdee3137b5cf83cd608f3c42f",
-   "title": "MICROBOT (0xcEb78E23D45804A877844D9cdA114384E0B4aC37): a first Uniswap pool",
-   "content_text": "Uniswap v4. Public from 2026-08-29T11:00:09.000Z.",
-   "url": "https://robinhoodchain.blockscout.com/tx/0xab49afa572ff68aa036267e60cd183f9715c66a83455db214be46fc4cc274a7c",
    "date_published": "2026-11-29T00:30:09.364Z"
   }
  ]
