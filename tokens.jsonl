@@ -1761,3 +1761,8 @@
 {"token":"0xCC3DC6fC9918b9846d1AD5Aaea740f8beD9a1e18","symbol":"DEMOTHREE","name":"Demo3x","sources":["LI.FI"],"observedAt":"2026-12-04T10:56:00.135Z"}
 {"token":"0x7453223543bBcb27cC024AD4728068A7ce7852f7","symbol":"POOH","name":"Winnie The Pooh","sources":["LI.FI"],"observedAt":"2026-12-05T11:11:36.064Z"}
 {"token":"0xA96C0B3a068889d7B8eb9f9487e9BD1324cbD834","symbol":"USDG","name":"United Syndicate of Degen Gold","sources":["Robinhood Chain"],"observedAt":"2026-12-05T13:29:43.943Z"}
+{"token":"0x8EAA4f1D6A8a710326c5690196ab995b0C42557D","symbol":"$RONSOL","name":"Ronaldo on Solana","sources":["Robinhood Chain"],"observedAt":"2026-12-06T02:44:10.564Z"}
+{"token":"0xA39d5c9C63c38f1B47899B6e3619C20a072973c7","symbol":"CASHCAT","name":"Cash is Cat","sources":["Robinhood Chain"],"observedAt":"2026-12-06T09:40:51.846Z"}
+{"token":"0xC53c1cD6d90dA066178fd44bdFa8343FDEee134E","symbol":"MRV","name":"Minerva","sources":["Robinhood Chain"],"observedAt":"2026-12-06T12:18:07.833Z"}
+{"token":"0x00B897723941017Bb6116a38daE36A7c08e41111","symbol":"RODINO","name":"Mascot of Memecoin.fun","sources":["LI.FI"],"observedAt":"2026-12-06T13:02:11.531Z"}
+{"token":"0x1e786d31934fC64F450eE47e3F61B41516312f4E","symbol":"SIGIL","name":"Sigil","sources":["CoinGecko"],"observedAt":"2026-12-06T19:44:44.757Z"}

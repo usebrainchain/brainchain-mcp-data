@@ -6,6 +6,69 @@
  "description": "Dated public steps of Robinhood Chain tokens, and the venues that listed them, as the BrainChain MCP records them.",
  "items": [
   {
+   "id": "44ca278ac3d6c9be16eb87841ada4b96",
+   "title": "RODINO (0x00B897723941017Bb6116a38daE36A7c08e41111): a first Uniswap pool",
+   "content_text": "Uniswap v4. Public from 2026-07-14T13:36:09.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0x961776a719139a7e5e7c7c8c792e10042f77e9e9cced05afeab3c0ec43078b21",
+   "date_published": "2026-12-07T00:30:05.213Z"
+  },
+  {
+   "id": "48daad376064b5cecf5b95d6da2fa2cf",
+   "title": "SIGIL (0x1e786d31934fC64F450eE47e3F61B41516312f4E): a first Uniswap pool",
+   "content_text": "Uniswap v4. Public from 2026-11-23T15:35:32.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0x891d328c809551236d18fddd060401b6b6f8ea20caf5ba881b79fd25ac72abb2",
+   "date_published": "2026-12-07T00:30:05.213Z"
+  },
+  {
+   "id": "6be35dffb394c14820dc8fe04a127572",
+   "title": "$RONSOL (0x8EAA4f1D6A8a710326c5690196ab995b0C42557D): a first Uniswap pool",
+   "content_text": "Uniswap v3. Public from 2026-12-06T02:24:56.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0x9c6cbfb8bba09debd8627afcfd490d7c9896433f6cd4402724f3497fc9109064",
+   "date_published": "2026-12-07T00:30:05.213Z"
+  },
+  {
+   "id": "6cb4cd5f712ae802a40b7233925c3341",
+   "title": "CASHCAT (0xA39d5c9C63c38f1B47899B6e3619C20a072973c7): a first Uniswap pool",
+   "content_text": "Uniswap v4. Public from 2026-12-06T08:45:57.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0x1d82b8074e9b87f7447b103e91ce3af2fc9b674514f4c73083bbdaccbd7e6656",
+   "date_published": "2026-12-07T00:30:05.213Z"
+  },
+  {
+   "id": "9651c6c5021e5fc1ad32c40cd5f28873",
+   "title": "MRV (0xC53c1cD6d90dA066178fd44bdFa8343FDEee134E): a first Uniswap pool",
+   "content_text": "Uniswap v4. Public from 2026-12-06T12:06:27.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0xbb990adaf69d3d83b8465fb4aaa42ed983e6a10907f6e4937bfb3311fa4cd1d6",
+   "date_published": "2026-12-07T00:30:05.213Z"
+  },
+  {
+   "id": "68192ca35488b26f93b6e1a6375781be",
+   "title": "SIGIL (0x1e786d31934fC64F450eE47e3F61B41516312f4E): LI.FI or CoinGecko listing it",
+   "content_text": "CoinGecko. Public from 2026-12-06T19:44:44.757Z.",
+   "url": "https://tokens.coingecko.com/robinhood/all.json",
+   "date_published": "2026-12-06T19:44:44.757Z"
+  },
+  {
+   "id": "dbeca5c31a2a3fdd9a4e625bffa26445",
+   "title": "UNIPEG (0xD3D5bE6558F84e628EE091B511Df92b4e461a53b): LI.FI or CoinGecko listing it",
+   "content_text": "LI.FI. Public from 2026-12-06T18:32:19.291Z.",
+   "url": "https://li.quest/v1/tokens?chains=4663",
+   "date_published": "2026-12-06T18:32:19.291Z"
+  },
+  {
+   "id": "9c0200b699edb83237c8f2509c2920ef",
+   "title": "TOOLS (0x4B7d1E5ec6889e63e70D39561edf925095dbed88): LI.FI or CoinGecko listing it",
+   "content_text": "LI.FI. Public from 2026-12-06T16:12:15.653Z.",
+   "url": "https://li.quest/v1/tokens?chains=4663",
+   "date_published": "2026-12-06T16:12:15.653Z"
+  },
+  {
+   "id": "0d5ef0e71c23af3fe2873bc896198a49",
+   "title": "RODINO (0x00B897723941017Bb6116a38daE36A7c08e41111): LI.FI or CoinGecko listing it",
+   "content_text": "LI.FI. Public from 2026-12-06T13:02:11.531Z.",
+   "url": "https://li.quest/v1/tokens?chains=4663",
+   "date_published": "2026-12-06T13:02:11.531Z"
+  },
+  {
    "id": "ce2a175786594912842093ee14717f56",
    "title": "POOH (0x7453223543bBcb27cC024AD4728068A7ce7852f7): a first Uniswap pool",
    "content_text": "Uniswap v3. Public from 2026-07-16T01:53:49.000Z.",
@@ -641,69 +704,6 @@
    "content_text": "CoinGecko. Public from 2026-11-29T09:09:00.837Z.",
    "url": "https://tokens.coingecko.com/robinhood/all.json",
    "date_published": "2026-11-29T09:09:00.837Z"
-  },
-  {
-   "id": "a1165c1421a1dd3f281fba362bb22337",
-   "title": "FPUMP (0xD178A1E0b7Ab58a5F4801Ecea1e0fB35C9Ca685a): LI.FI or CoinGecko listing it",
-   "content_text": "LI.FI. Public from 2026-11-29T08:09:16.018Z.",
-   "url": "https://li.quest/v1/tokens?chains=4663",
-   "date_published": "2026-11-29T08:09:16.018Z"
-  },
-  {
-   "id": "b303beb5578c9915c36e489f1b688c81",
-   "title": "HELIA (0xA3B9120593C93169E36A0CDea1324584B745E03f): LI.FI or CoinGecko listing it",
-   "content_text": "LI.FI. Public from 2026-11-29T04:49:11.991Z.",
-   "url": "https://li.quest/v1/tokens?chains=4663",
-   "date_published": "2026-11-29T04:49:11.991Z"
-  },
-  {
-   "id": "9233b180a9bea522bf389c489082bbd3",
-   "title": "TA (0x9cA1cC0c90d97B4F36c5E2232d4fbD705a73c65d): LI.FI or CoinGecko listing it",
-   "content_text": "LI.FI. Public from 2026-11-29T02:39:10.286Z.",
-   "url": "https://li.quest/v1/tokens?chains=4663",
-   "date_published": "2026-11-29T02:39:10.286Z"
-  },
-  {
-   "id": "a7e566f0b50ffd5589bfac66f9510499",
-   "title": "ROOTAI (0x4d97179A450761D8dA7dED82fb979d542bab9275): a first Uniswap pool",
-   "content_text": "Uniswap v3. Public from 2026-07-13T06:04:44.000Z.",
-   "url": "https://robinhoodchain.blockscout.com/tx/0x4822663f1bd25188cae51a2a52d3162ead0dcdfc61893709ed7022dcb2913efb",
-   "date_published": "2026-11-29T00:30:09.364Z"
-  },
-  {
-   "id": "288d62c975d239b68779a44513832c8a",
-   "title": "ROOTAI (0x4d97179A450761D8dA7dED82fb979d542bab9275): a first Uniswap pool",
-   "content_text": "Uniswap v4. Public from 2026-07-13T03:39:14.000Z.",
-   "url": "https://robinhoodchain.blockscout.com/tx/0xe772ff03f0d93961922175bbac808c9cdee9c2c8aa7dd382ebb1a72850e04068",
-   "date_published": "2026-11-29T00:30:09.364Z"
-  },
-  {
-   "id": "7975a05bc65d43719f7617c058426d0c",
-   "title": "O (0x500A02a20B0B0A3F3efCCFc0559543F5743bd1C4): a first Uniswap pool",
-   "content_text": "Uniswap v4. Public from 2026-10-08T04:13:08.000Z.",
-   "url": "https://robinhoodchain.blockscout.com/tx/0x95827e4d6aac1f8055301930f7ce1bb91a6d4645a58abe3251e4f26470da3841",
-   "date_published": "2026-11-29T00:30:09.364Z"
-  },
-  {
-   "id": "c89b2ad27d09f6a6f155c144938a6677",
-   "title": "EVAUSDT (0x501eBf66d76A96D4FB26ccead42957653e16B8B8): a first Uniswap pool",
-   "content_text": "Uniswap v4. Public from 2026-09-11T02:40:36.000Z.",
-   "url": "https://robinhoodchain.blockscout.com/tx/0x1abc566688ac339efab3d44b688c5fd74a31fc17869b422b1244fd9279f767a9",
-   "date_published": "2026-11-29T00:30:09.364Z"
-  },
-  {
-   "id": "35ba58d00db7edbaabfbe70151b5972f",
-   "title": "TWT (0x68577a5e1489CB83034E80E5fE20388Af9Fda4AA): a first Uniswap pool",
-   "content_text": "Uniswap v4. Public from 2026-09-02T02:00:38.000Z.",
-   "url": "https://robinhoodchain.blockscout.com/tx/0x2a03247f4e8c457b66ed040c153665a59eedbda1b5332ee9b66c575be796fe86",
-   "date_published": "2026-11-29T00:30:09.364Z"
-  },
-  {
-   "id": "eb3e40fbecab0bb68aef7b89ccfd6a94",
-   "title": "EVAUSDC (0x741bD193B6b40f8703d2e116FD1965421f290F58): a first Uniswap pool",
-   "content_text": "Uniswap v4. Public from 2026-09-11T02:48:07.000Z.",
-   "url": "https://robinhoodchain.blockscout.com/tx/0xc85552198e1f1c29b13f4807bb49d57f01acac0fdc44bf521fd4a292ed558db1",
-   "date_published": "2026-11-29T00:30:09.364Z"
   }
  ]
 }
