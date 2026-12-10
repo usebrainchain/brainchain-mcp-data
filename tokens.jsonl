@@ -1770,3 +1770,36 @@
 {"token":"0xDC1FBB12519d468883Db85E90D646a7a843fa90d","symbol":"AMC","name":"American Meme Cartel","sources":["Robinhood Chain"],"observedAt":"2026-12-08T09:16:38.207Z"}
 {"token":"0x616a037Cc0fC9B32DC039112D9c8876045abbCd0","symbol":"MORTISE","name":"Mortise","sources":["CoinGecko"],"observedAt":"2026-12-08T14:13:11.259Z"}
 {"token":"0xe81880c1C5054245e036359f5c7be31606E79F56","symbol":"JINQIAN","name":"Money Mushroom","sources":["LI.FI"],"observedAt":"2026-12-08T22:48:44.926Z"}
+{"token":"0x006E09c3E79016a7aE3A9fcA043E531403CF0e25","name":"HDFC Bank Limited • Robinhood","sources":["BitGo"],"observedAt":"2026-12-09T06:25:46.743Z"}
+{"token":"0x08285A19a37C573769655BdF8fa8EF4aE0813265","name":"JD.com, Inc. • Robinhood","sources":["BitGo"],"observedAt":"2026-12-09T06:25:46.743Z"}
+{"token":"0x0aeD90e02264f56aaB9191545FfB83ACe2E5d7e4","name":"Grab Holdings Limited • Robinhood","sources":["BitGo"],"observedAt":"2026-12-09T06:25:46.743Z"}
+{"token":"0x0cE905aE85fdB90337720371933cf8C23F96D072","name":"Verizon Communications Inc. • Robinhood","sources":["BitGo"],"observedAt":"2026-12-09T06:25:46.743Z"}
+{"token":"0x1B71FD7808D0eE8189059E0c6F4Bf5a9f3eEB4eA","name":"Baidu, Inc. • Robinhood","sources":["BitGo"],"observedAt":"2026-12-09T06:25:46.743Z"}
+{"token":"0x2129457ec6BB57F9B372e2077141A5a902b36E9D","name":"HOOW • Robinhood","sources":["BitGo"],"observedAt":"2026-12-09T06:25:46.743Z"}
+{"token":"0x21703A015743705D9303f68F2c4AF61D46e70D75","name":"Wayfair Inc. • Robinhood","sources":["BitGo"],"observedAt":"2026-12-09T06:25:46.743Z"}
+{"token":"0x2bC3698F594e72d33119996F89F89f4D6f5d7861","name":"Royal Caribbean Cruises Ltd. • Robinhood","sources":["BitGo"],"observedAt":"2026-12-09T06:25:46.743Z"}
+{"token":"0x43793F46cf7C2816542Eb6F6Ec47a6b4581e89F6","name":"American Express Company • Robinhood","sources":["BitGo"],"observedAt":"2026-12-09T06:25:46.743Z"}
+{"token":"0x4631641d46FEa9a22AE3B6ee14f417B100405334","name":"The Home Depot, Inc. • Robinhood","sources":["BitGo"],"observedAt":"2026-12-09T06:25:46.743Z"}
+{"token":"0x5cD5218dd84b94bB9De20511Eb3887C3C4Bc97fb","name":"NIKE, Inc. • Robinhood","sources":["BitGo"],"observedAt":"2026-12-09T06:25:46.743Z"}
+{"token":"0x698A1E78f35EfE596b31E9fC3011f00aBb499021","name":"Lowe's Companies, Inc. • Robinhood","sources":["BitGo"],"observedAt":"2026-12-09T06:25:46.743Z"}
+{"token":"0x69a84655156CD1DA75eFD9990BE8c88cf25B8e4C","name":"Booking Holdings Inc. • Robinhood","sources":["BitGo"],"observedAt":"2026-12-09T06:25:46.743Z"}
+{"token":"0x7249f0C60a4820BD8D1D3247b81dE8D5234eE96a","name":"AT&T Inc. • Robinhood","sources":["BitGo"],"observedAt":"2026-12-09T06:25:46.743Z"}
+{"token":"0x8B8dAa9d27741528F567221eD724aBB963D9aB26","symbol":"SONY","name":"Sony Group Corporation • Robinhood","sources":["BitGo","CoinGecko"],"observedAt":"2026-12-09T06:25:46.743Z"}
+{"token":"0x9DFE45b1E8F61AC38a22634116F282Ef0e2319ca","name":"AbbVie Inc. • Robinhood","sources":["BitGo"],"observedAt":"2026-12-09T06:25:46.743Z"}
+{"token":"0xA25B2aB5E74227445177479216626cCfFc42019A","name":"Peanut the Squirrel","sources":["BitGo"],"observedAt":"2026-12-09T06:25:46.743Z"}
+{"token":"0xa730c43Ca6923c79263179Dc984F9DCDb60F3C13","name":"The TJX Companies, Inc. • Robinhood","sources":["BitGo"],"observedAt":"2026-12-09T06:25:46.743Z"}
+{"token":"0xaD893bA0E72E7feF71658160a05C0ddc81d1E450","name":"VSXY • Robinhood","sources":["BitGo"],"observedAt":"2026-12-09T06:25:46.743Z"}
+{"token":"0xB8e4fbb9cd7739D317415B31EaC090d287b5633D","name":"CVS Health Corporation • Robinhood","sources":["BitGo"],"observedAt":"2026-12-09T06:25:46.743Z"}
+{"token":"0xC0265064a218A1274a0b1F789438DCD253F7d3e5","name":"Caterpillar Inc. • Robinhood","sources":["BitGo"],"observedAt":"2026-12-09T06:25:46.743Z"}
+{"token":"0xc19F19E68fc432038be90f92982cC4062429C3E8","name":"Bank of America Corporation • Robinhood","sources":["BitGo"],"observedAt":"2026-12-09T06:25:46.743Z"}
+{"token":"0xC8c5184a024d3288fF6E1E3818706D4Ca0BF4fa3","name":"Sea Limited • Robinhood","sources":["BitGo"],"observedAt":"2026-12-09T06:25:46.743Z"}
+{"token":"0xcA709dBE8cD0c4e04E0a7BAFb2bc3FE470EEa488","name":"Walmart Inc. • Robinhood","sources":["BitGo"],"observedAt":"2026-12-09T06:25:46.743Z"}
+{"token":"0xcb04EA5828b1AC0846E20eB291867b06363C23da","name":"PDD Holdings Inc. • Robinhood","sources":["BitGo"],"observedAt":"2026-12-09T06:25:46.743Z"}
+{"token":"0xD322E1AAA5598fAA30cb793fF3A311Ad75BCf4fe","name":"Delta Air Lines, Inc. • Robinhood","sources":["BitGo"],"observedAt":"2026-12-09T06:25:46.743Z"}
+{"token":"0xe83E9D119E456019FCA488ee19D689a7271F5b33","name":"Merck & Co., Inc. • Robinhood","sources":["BitGo"],"observedAt":"2026-12-09T06:25:46.743Z"}
+{"token":"0xfc16E3A0641a95E02c736371204886Af944C02C3","name":"Rocket Companies, Inc. • Robinhood","sources":["BitGo"],"observedAt":"2026-12-09T06:25:46.743Z"}
+{"token":"0xfF872E3102552e1bCdAB659c6682c5BBa6D3cF8e","name":"Novo Nordisk A/S • Robinhood","sources":["BitGo"],"observedAt":"2026-12-09T06:25:46.743Z"}
+{"token":"0x1f9ceb57F2A45Aa19fc11EbC4fcfF71C200965D5","name":"Berkshire Hathaway Inc. • Robinhood","sources":["BitGo"],"observedAt":"2026-12-09T08:46:23.218Z"}
+{"token":"0x61EB2359471DEa08bDfFD5914e5c26EDF9e42970","symbol":"IMD6900","name":"Identity.md 6900","sources":["Robinhood Chain"],"observedAt":"2026-12-09T09:57:51.464Z"}
+{"token":"0x36C51C465f5F8F25DC201F0152357Cca394D2510","symbol":"USDA","name":"Atlantis USD","sources":["CoinGecko"],"observedAt":"2026-12-09T14:13:14.594Z"}
+{"token":"0x401bbf3bb089d5b21D5BA27277e7A21Fd7531eD4","symbol":"富贵","name":"富贵","sources":["LI.FI"],"observedAt":"2026-12-09T18:09:13.925Z"}
