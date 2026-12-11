@@ -1803,3 +1803,6 @@
 {"token":"0x61EB2359471DEa08bDfFD5914e5c26EDF9e42970","symbol":"IMD6900","name":"Identity.md 6900","sources":["Robinhood Chain"],"observedAt":"2026-12-09T09:57:51.464Z"}
 {"token":"0x36C51C465f5F8F25DC201F0152357Cca394D2510","symbol":"USDA","name":"Atlantis USD","sources":["CoinGecko"],"observedAt":"2026-12-09T14:13:14.594Z"}
 {"token":"0x401bbf3bb089d5b21D5BA27277e7A21Fd7531eD4","symbol":"富贵","name":"富贵","sources":["LI.FI"],"observedAt":"2026-12-09T18:09:13.925Z"}
+{"token":"0x9FaE5C14252275BEA63CB5bCaAc9793cd87C1E18","symbol":"CLAWDE","name":"CLAWDE","sources":["CoinGecko"],"observedAt":"2026-12-10T04:13:16.964Z"}
+{"token":"0x51Ba8B360feE0C88bbe4fA613aA07A85086dab28","symbol":"USDG","name":"United Strength of Degen Global Dollar","sources":["Robinhood Chain"],"observedAt":"2026-12-10T09:19:10.274Z"}
+{"token":"0x7D5AfaBD12a30eC1e213BBcEfaCeD2ffbdE56948","symbol":"USDG","name":"United States Globall Dollars Gold","sources":["Robinhood Chain"],"observedAt":"2026-12-10T20:10:24.754Z"}
