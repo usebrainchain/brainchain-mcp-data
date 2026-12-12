@@ -6,6 +6,146 @@
  "description": "Dated public steps of Robinhood Chain tokens, and the venues that listed them, as the BrainChain MCP records them.",
  "items": [
   {
+   "id": "27cb1a6ba1ef98df8f624a4ab89e692e",
+   "title": "SDM (0x764A7cfe40984180c55554D9A1Cfb341D1BD0CF3): a first Uniswap pool",
+   "content_text": "Uniswap v4. Public from 2026-12-10T21:41:27.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0x51ecbb70b9d609a64af7bccbeb603955b0d1ef0afaf3a35e99f79c133fcc6cc2",
+   "date_published": "2026-12-12T00:30:11.071Z"
+  },
+  {
+   "id": "7cb0e6d6af299ef90e8781bc9663adf8",
+   "title": "HOOJA (0xC9E9Cb5b982fa6F268766F12Af55343675c9dc70): a first Uniswap pool",
+   "content_text": "Uniswap v3. Public from 2026-12-02T00:10:49.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0x6ffc981c962ad5abb65c7ccd1a28e2fc73e1d9d5c4144b5f6a8ce870aea2ee9f",
+   "date_published": "2026-12-12T00:30:11.071Z"
+  },
+  {
+   "id": "0c9716b4e0da374b1d8b04c9509dca26",
+   "title": "HOOJA (0xC9E9Cb5b982fa6F268766F12Af55343675c9dc70): a first Uniswap pool",
+   "content_text": "Uniswap v4. Public from 2026-12-01T23:07:01.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0x1b2929dff7c3601886db853835293087f9191219034c034c8a05671867ea8655",
+   "date_published": "2026-12-12T00:30:11.071Z"
+  },
+  {
+   "id": "499a1a9b7ef4742f430f710320d23e3a",
+   "title": "GRACE (0xf05bAbB8172beA20E974B458C593399bE11250DD): a first Uniswap pool",
+   "content_text": "Uniswap v3. Public from 2026-07-15T04:54:06.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0x53e6eb6904e38c56af09c243c55eb826475f201251a676940d3b0ce0a5be3075",
+   "date_published": "2026-12-12T00:30:11.071Z"
+  },
+  {
+   "id": "f713ea4dbfeec590df9a794e4a9a429e",
+   "title": "GRACE (0xf05bAbB8172beA20E974B458C593399bE11250DD): a first Uniswap pool",
+   "content_text": "Uniswap v4. Public from 2026-07-15T05:00:11.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0x0ddd7f2a3ab1a1b1d60cf7ef36c2630099892dee2c16e931adde425e06f27c03",
+   "date_published": "2026-12-12T00:30:11.071Z"
+  },
+  {
+   "id": "e056d250a2f5d0c8c68547010f4c57c0",
+   "title": "FLETCH (0x3450598e419aBB5609f60e4B2Fda127ff0897777): LI.FI or CoinGecko listing it",
+   "content_text": "LI.FI. Public from 2026-12-11T23:30:53.956Z.",
+   "url": "https://li.quest/v1/tokens?chains=4663",
+   "date_published": "2026-12-11T23:30:53.956Z"
+  },
+  {
+   "id": "9a0f0be27b7fae97b1ade7562d064f54",
+   "title": "SLIPPY (0xF0568863195770965a6D8abb0aa87F4314b80320): LI.FI or CoinGecko listing it",
+   "content_text": "LI.FI. Public from 2026-12-11T18:15:43.232Z.",
+   "url": "https://li.quest/v1/tokens?chains=4663",
+   "date_published": "2026-12-11T18:15:43.232Z"
+  },
+  {
+   "id": "e851d0b8bdda763d016e691bdf3d0b47",
+   "title": "SBUX (0x176CdE2a6ae48dC6aF7C3b6FFf52b3f15CDda6d2): a first Uniswap pool",
+   "content_text": "Uniswap v3. Public from 2026-12-11T17:18:39.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0xfba4ef6d2888fb55e36b739bf2b7608acc84bfc727b6126025d76092810c3169",
+   "date_published": "2026-12-11T17:18:43.606Z"
+  },
+  {
+   "id": "64e889471e5bebf882a718c9c248209c",
+   "title": "DPZ (0x999129F011665F03516186BbF1a61476BC531323): a first Uniswap pool",
+   "content_text": "Uniswap v3. Public from 2026-12-11T17:17:20.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0xbf2bf6850b3b7b6bb1bfaa2a1a63394701bcb3fec0c1e742e9f7d937bebfac82",
+   "date_published": "2026-12-11T17:17:30.907Z"
+  },
+  {
+   "id": "4d63a186a0900b9150c28653e4e16e2c",
+   "title": "DASH (0x9cEEd531991D5C04c69A2497056c4b3e984Bca4d): a first Uniswap pool",
+   "content_text": "Uniswap v3. Public from 2026-12-11T17:16:08.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0x815371762aeb485b6c5b17988ed10f296cad2ff0345bb7351b12c2caaf5e0d80",
+   "date_published": "2026-12-11T17:16:18.009Z"
+  },
+  {
+   "id": "a92108947d23158edf97b4bcccb2a368",
+   "title": "CMG (0x677406e6d47a78Dd9416Cad79D93f8551282e5f6): a first Uniswap pool",
+   "content_text": "Uniswap v3. Public from 2026-12-11T17:13:37.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0x58752bd4011373913c6ab72e0a996d2239d82f9c592aee7c1c2795b30039e2fa",
+   "date_published": "2026-12-11T17:13:42.591Z"
+  },
+  {
+   "id": "86ca0869e4c470334dc869141165b1b4",
+   "title": "PEP (0x9B9C7ef9F0831DD4Af6dE6C525A04A792d577cC4): a first Uniswap pool",
+   "content_text": "Uniswap v3. Public from 2026-12-11T17:12:09.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0x93b9f6925feca62827ccfce3c185f7b14c74fbb9e10c0292189fc375a2c717c7",
+   "date_published": "2026-12-11T17:12:19.407Z"
+  },
+  {
+   "id": "cfae460d77280f281e9b0e63da2d196b",
+   "title": "KO (0xd938E7a9DFC827151815F0caA2Da82dca01De137): a first Uniswap pool",
+   "content_text": "Uniswap v3. Public from 2026-12-11T17:10:57.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0x93d52d3c5160dddf8a49934b701ec1e40dd2c9d4f69e40c4e392797cbe148bc7",
+   "date_published": "2026-12-11T17:11:06.781Z"
+  },
+  {
+   "id": "99497ab0a7cd40a728ff5c12266fe264",
+   "title": "MNST (0x22D8e3B004288DA6Da60195A17031eba47d537E7): a first Uniswap pool",
+   "content_text": "Uniswap v3. Public from 2026-12-11T17:03:55.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0x502e279f0860a8e8be9a50f0a8a8e32ce80b73aa0cce3eddad41c00a2475d3f9",
+   "date_published": "2026-12-11T17:04:02.335Z"
+  },
+  {
+   "id": "2de596d8229be503a8d0a5606015e4cf",
+   "title": "NINEHOOD (0x01397109534e47d3742e794D3a610fA1C3158888): LI.FI or CoinGecko listing it",
+   "content_text": "LI.FI. Public from 2026-12-11T08:45:25.500Z.",
+   "url": "https://li.quest/v1/tokens?chains=4663",
+   "date_published": "2026-12-11T08:45:25.500Z"
+  },
+  {
+   "id": "07a5edc0f96fac82384fc801c971280d",
+   "title": "HOOJA (0xC9E9Cb5b982fa6F268766F12Af55343675c9dc70): LI.FI or CoinGecko listing it",
+   "content_text": "CoinGecko. Public from 2026-12-11T08:43:20.566Z.",
+   "url": "https://tokens.coingecko.com/robinhood/all.json",
+   "date_published": "2026-12-11T08:43:20.566Z"
+  },
+  {
+   "id": "8a29357cbc2b58dab0963a6a27463435",
+   "title": "SDM (0x764A7cfe40984180c55554D9A1Cfb341D1BD0CF3): LI.FI or CoinGecko listing it",
+   "content_text": "LI.FI. Public from 2026-12-11T03:45:14.464Z.",
+   "url": "https://li.quest/v1/tokens?chains=4663",
+   "date_published": "2026-12-11T03:45:14.464Z"
+  },
+  {
+   "id": "870e4ef119efd19b69649c68267fd84c",
+   "title": "GRACE (0xf05bAbB8172beA20E974B458C593399bE11250DD): LI.FI or CoinGecko listing it",
+   "content_text": "LI.FI. Public from 2026-12-11T03:40:14.037Z.",
+   "url": "https://li.quest/v1/tokens?chains=4663",
+   "date_published": "2026-12-11T03:40:14.037Z"
+  },
+  {
+   "id": "459c3d91e4e69b7bc8cf6e8c648e8aed",
+   "title": "ROBINVAULT (0x77061B45C5E4D440bd681B5F72BD0F4231a6fC04): LI.FI or CoinGecko listing it",
+   "content_text": "LI.FI. Public from 2026-12-11T02:30:12.240Z.",
+   "url": "https://li.quest/v1/tokens?chains=4663",
+   "date_published": "2026-12-11T02:30:12.240Z"
+  },
+  {
+   "id": "a3632ae8c461dc1b1f5d8f8b85829e4a",
+   "title": "MARKETCAT (0xfB97e1CA99378eA348Eb794cbed099408ca74D1C): LI.FI or CoinGecko listing it",
+   "content_text": "LI.FI. Public from 2026-12-11T02:20:11.654Z.",
+   "url": "https://li.quest/v1/tokens?chains=4663",
+   "date_published": "2026-12-11T02:20:11.654Z"
+  },
+  {
    "id": "93edbf06c9053a169a9c26ecc543fab5",
    "title": "USDG (0x51Ba8B360feE0C88bbe4fA613aA07A85086dab28): a first Uniswap pool",
    "content_text": "Uniswap v4. Public from 2026-12-10T09:03:02.000Z.",
@@ -564,146 +704,6 @@
    "content_text": "BitGo. Public from 2026-12-09T09:55:54.000Z.",
    "url": "https://github.com/BitGo/BitGoJS/commit/b94c1bfc4d6efd44609acf93e6bf6a1252bd1e5f",
    "date_published": "2026-12-09T09:56:03.622Z"
-  },
-  {
-   "id": "3ef55619ff39d699d8dc0e678810a946",
-   "title": "0xaD893bA0E72E7feF71658160a05C0ddc81d1E450: BitGo's merge of it into its Robinhood Chain tokens",
-   "content_text": "BitGo. Public from 2026-12-09T09:55:54.000Z.",
-   "url": "https://github.com/BitGo/BitGoJS/commit/b94c1bfc4d6efd44609acf93e6bf6a1252bd1e5f",
-   "date_published": "2026-12-09T09:56:03.622Z"
-  },
-  {
-   "id": "074b4a180279cfb53a2f5b0c4a46f055",
-   "title": "0xB8e4fbb9cd7739D317415B31EaC090d287b5633D: BitGo's merge of it into its Robinhood Chain tokens",
-   "content_text": "BitGo. Public from 2026-12-09T09:55:54.000Z.",
-   "url": "https://github.com/BitGo/BitGoJS/commit/b94c1bfc4d6efd44609acf93e6bf6a1252bd1e5f",
-   "date_published": "2026-12-09T09:56:03.622Z"
-  },
-  {
-   "id": "ee8765769a69ffd7ee27e70d76e40a54",
-   "title": "0xC0265064a218A1274a0b1F789438DCD253F7d3e5: BitGo's merge of it into its Robinhood Chain tokens",
-   "content_text": "BitGo. Public from 2026-12-09T09:55:54.000Z.",
-   "url": "https://github.com/BitGo/BitGoJS/commit/b94c1bfc4d6efd44609acf93e6bf6a1252bd1e5f",
-   "date_published": "2026-12-09T09:56:03.622Z"
-  },
-  {
-   "id": "b62f0e1ad6c1ad6308163e918d53f943",
-   "title": "0xc19F19E68fc432038be90f92982cC4062429C3E8: BitGo's merge of it into its Robinhood Chain tokens",
-   "content_text": "BitGo. Public from 2026-12-09T09:55:54.000Z.",
-   "url": "https://github.com/BitGo/BitGoJS/commit/b94c1bfc4d6efd44609acf93e6bf6a1252bd1e5f",
-   "date_published": "2026-12-09T09:56:03.622Z"
-  },
-  {
-   "id": "839d246c6161dc9b95b2ee8d17509a7b",
-   "title": "0xC8c5184a024d3288fF6E1E3818706D4Ca0BF4fa3: BitGo's merge of it into its Robinhood Chain tokens",
-   "content_text": "BitGo. Public from 2026-12-09T09:55:54.000Z.",
-   "url": "https://github.com/BitGo/BitGoJS/commit/b94c1bfc4d6efd44609acf93e6bf6a1252bd1e5f",
-   "date_published": "2026-12-09T09:56:03.622Z"
-  },
-  {
-   "id": "4fd2d6558c0b2240b821ea66427f0b51",
-   "title": "0xcA709dBE8cD0c4e04E0a7BAFb2bc3FE470EEa488: BitGo's merge of it into its Robinhood Chain tokens",
-   "content_text": "BitGo. Public from 2026-12-09T09:55:54.000Z.",
-   "url": "https://github.com/BitGo/BitGoJS/commit/b94c1bfc4d6efd44609acf93e6bf6a1252bd1e5f",
-   "date_published": "2026-12-09T09:56:03.622Z"
-  },
-  {
-   "id": "9ede9a7f44a1824dda17e132c2c006e5",
-   "title": "0xcb04EA5828b1AC0846E20eB291867b06363C23da: BitGo's merge of it into its Robinhood Chain tokens",
-   "content_text": "BitGo. Public from 2026-12-09T09:55:54.000Z.",
-   "url": "https://github.com/BitGo/BitGoJS/commit/b94c1bfc4d6efd44609acf93e6bf6a1252bd1e5f",
-   "date_published": "2026-12-09T09:56:03.622Z"
-  },
-  {
-   "id": "3e475b724606537ee2b48b4823fb387a",
-   "title": "0xD322E1AAA5598fAA30cb793fF3A311Ad75BCf4fe: BitGo's merge of it into its Robinhood Chain tokens",
-   "content_text": "BitGo. Public from 2026-12-09T09:55:54.000Z.",
-   "url": "https://github.com/BitGo/BitGoJS/commit/b94c1bfc4d6efd44609acf93e6bf6a1252bd1e5f",
-   "date_published": "2026-12-09T09:56:03.622Z"
-  },
-  {
-   "id": "7b4e35a299c36a133860a59a3a9fdb4e",
-   "title": "0xe83E9D119E456019FCA488ee19D689a7271F5b33: BitGo's merge of it into its Robinhood Chain tokens",
-   "content_text": "BitGo. Public from 2026-12-09T09:55:54.000Z.",
-   "url": "https://github.com/BitGo/BitGoJS/commit/b94c1bfc4d6efd44609acf93e6bf6a1252bd1e5f",
-   "date_published": "2026-12-09T09:56:03.622Z"
-  },
-  {
-   "id": "8f26481b77157bec74d9e79adc49c511",
-   "title": "0xfc16E3A0641a95E02c736371204886Af944C02C3: BitGo's merge of it into its Robinhood Chain tokens",
-   "content_text": "BitGo. Public from 2026-12-09T09:55:54.000Z.",
-   "url": "https://github.com/BitGo/BitGoJS/commit/b94c1bfc4d6efd44609acf93e6bf6a1252bd1e5f",
-   "date_published": "2026-12-09T09:56:03.622Z"
-  },
-  {
-   "id": "6bb1c63c29d3ad0695d08275ee73be80",
-   "title": "0xfF872E3102552e1bCdAB659c6682c5BBa6D3cF8e: BitGo's merge of it into its Robinhood Chain tokens",
-   "content_text": "BitGo. Public from 2026-12-09T09:55:54.000Z.",
-   "url": "https://github.com/BitGo/BitGoJS/commit/b94c1bfc4d6efd44609acf93e6bf6a1252bd1e5f",
-   "date_published": "2026-12-09T09:56:03.622Z"
-  },
-  {
-   "id": "b11cc9aff882c8949ea7bbcb5bf60af1",
-   "title": "0x1f9ceb57F2A45Aa19fc11EbC4fcfF71C200965D5: a pull request adding it to BitGo's code",
-   "content_text": "BitGo. Public from 2026-12-09T08:46:10.000Z.",
-   "url": "https://github.com/BitGo/BitGoJS/pull/10303",
-   "date_published": "2026-12-09T08:46:23.218Z"
-  },
-  {
-   "id": "aea4b1813dd2adfb89384b802a303ee6",
-   "title": "0x006E09c3E79016a7aE3A9fcA043E531403CF0e25: a pull request adding it to BitGo's code",
-   "content_text": "BitGo. Public from 2026-12-09T06:25:32.000Z.",
-   "url": "https://github.com/BitGo/BitGoJS/pull/10303",
-   "date_published": "2026-12-09T06:25:46.743Z"
-  },
-  {
-   "id": "93b3ce1b28cee6feffe69e443f0fefed",
-   "title": "0x08285A19a37C573769655BdF8fa8EF4aE0813265: a pull request adding it to BitGo's code",
-   "content_text": "BitGo. Public from 2026-12-09T06:25:32.000Z.",
-   "url": "https://github.com/BitGo/BitGoJS/pull/10303",
-   "date_published": "2026-12-09T06:25:46.743Z"
-  },
-  {
-   "id": "6a91e7fc64d8f2831c19eeafcce59e1a",
-   "title": "0x0aeD90e02264f56aaB9191545FfB83ACe2E5d7e4: a pull request adding it to BitGo's code",
-   "content_text": "BitGo. Public from 2026-12-09T06:25:32.000Z.",
-   "url": "https://github.com/BitGo/BitGoJS/pull/10303",
-   "date_published": "2026-12-09T06:25:46.743Z"
-  },
-  {
-   "id": "dab9e9f4af8067ec10c4ea40c8ccee68",
-   "title": "0x0cE905aE85fdB90337720371933cf8C23F96D072: a pull request adding it to BitGo's code",
-   "content_text": "BitGo. Public from 2026-12-09T06:25:32.000Z.",
-   "url": "https://github.com/BitGo/BitGoJS/pull/10303",
-   "date_published": "2026-12-09T06:25:46.743Z"
-  },
-  {
-   "id": "d561ebd74fe1fdc7ec410aa3c82160d5",
-   "title": "0x1B71FD7808D0eE8189059E0c6F4Bf5a9f3eEB4eA: a pull request adding it to BitGo's code",
-   "content_text": "BitGo. Public from 2026-12-09T06:25:32.000Z.",
-   "url": "https://github.com/BitGo/BitGoJS/pull/10303",
-   "date_published": "2026-12-09T06:25:46.743Z"
-  },
-  {
-   "id": "e954b0590360e997af5dbcfa5cc1f2c8",
-   "title": "0x2129457ec6BB57F9B372e2077141A5a902b36E9D: a pull request adding it to BitGo's code",
-   "content_text": "BitGo. Public from 2026-12-09T06:25:32.000Z.",
-   "url": "https://github.com/BitGo/BitGoJS/pull/10303",
-   "date_published": "2026-12-09T06:25:46.743Z"
-  },
-  {
-   "id": "1aa4e8cef0784e8c67c21a8659ab20e6",
-   "title": "0x21703A015743705D9303f68F2c4AF61D46e70D75: a pull request adding it to BitGo's code",
-   "content_text": "BitGo. Public from 2026-12-09T06:25:32.000Z.",
-   "url": "https://github.com/BitGo/BitGoJS/pull/10303",
-   "date_published": "2026-12-09T06:25:46.743Z"
-  },
-  {
-   "id": "0063e434efee8a585bca9f17419ab411",
-   "title": "0x2bC3698F594e72d33119996F89F89f4D6f5d7861: a pull request adding it to BitGo's code",
-   "content_text": "BitGo. Public from 2026-12-09T06:25:32.000Z.",
-   "url": "https://github.com/BitGo/BitGoJS/pull/10303",
-   "date_published": "2026-12-09T06:25:46.743Z"
   }
  ]
 }
