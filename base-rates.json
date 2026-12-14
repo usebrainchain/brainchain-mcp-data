@@ -1,11 +1,11 @@
 {
- "readAt": "2026-12-13T00:30:08.578Z",
- "headBlock": 136708518,
- "cut": "2026-12-13T00:30:08.000Z",
+ "readAt": "2026-12-14T00:30:13.637Z",
+ "headBlock": 137451245,
+ "cut": "2026-12-14T00:30:13.000Z",
  "through": {
-  "head": 136708518,
-  "pools": 136708952,
-  "approvals": 136708518,
+  "head": 137451245,
+  "pools": 137453513,
+  "approvals": 137451245,
   "wallets": [
    "0x51C72848c68a965f66FA7a88855F9f7784502a7F",
    "0xf8191D98ae98d2f7aBDFB63A9b0b812b93C873AA",
@@ -18,7 +18,7 @@
  "kinds": [
   {
    "step": "pool",
-   "n": 1192080,
+   "n": 1194054,
    "undated": 0,
    "unconfirmed": {
     "rows": 11,
@@ -39,10 +39,10 @@
    "windows": [
     {
      "days": 7,
-     "steps": 1179476,
+     "steps": 1180984,
      "outcomes": {
       "any": {
-       "eligible": 1179475,
+       "eligible": 1180983,
        "before": 1,
        "unknown": 21,
        "followed": 0,
@@ -79,7 +79,7 @@
        }
       },
       "robinhood_page": {
-       "eligible": 1179476,
+       "eligible": 1180984,
        "before": 0,
        "unknown": 21,
        "followed": 0,
@@ -114,7 +114,7 @@
        }
       },
       "robinhood_tradable": {
-       "eligible": 1179476,
+       "eligible": 1180984,
        "before": 0,
        "unknown": 6,
        "followed": 0,
@@ -134,7 +134,7 @@
        }
       },
       "kucoin": {
-       "eligible": 1179476,
+       "eligible": 1180984,
        "before": 0,
        "unknown": 0,
        "followed": 0,
@@ -147,7 +147,7 @@
        }
       },
       "gate": {
-       "eligible": 1179476,
+       "eligible": 1180984,
        "before": 0,
        "unknown": 0,
        "followed": 0,
@@ -160,7 +160,7 @@
        }
       },
       "kraken": {
-       "eligible": 1179476,
+       "eligible": 1180984,
        "before": 0,
        "unknown": 0,
        "followed": 0,
@@ -173,7 +173,7 @@
        }
       },
       "binance_futures": {
-       "eligible": 1179476,
+       "eligible": 1180984,
        "before": 0,
        "unknown": 0,
        "followed": 0,
@@ -186,7 +186,7 @@
        }
       },
       "upbit": {
-       "eligible": 1179476,
+       "eligible": 1180984,
        "before": 0,
        "unknown": 0,
        "followed": 0,
@@ -199,7 +199,7 @@
        }
       },
       "bithumb": {
-       "eligible": 1179476,
+       "eligible": 1180984,
        "before": 0,
        "unknown": 0,
        "followed": 0,
@@ -212,7 +212,7 @@
        }
       },
       "bitget": {
-       "eligible": 1179475,
+       "eligible": 1180983,
        "before": 1,
        "unknown": 0,
        "followed": 0,
@@ -230,14 +230,14 @@
     },
     {
      "days": 30,
-     "steps": 1136998,
+     "steps": 1139075,
      "outcomes": {
       "any": {
-       "eligible": 1136997,
+       "eligible": 1139074,
        "before": 1,
        "unknown": 20,
        "followed": 4,
-       "share": 0.000003518,
+       "share": 0.000003512,
        "medianLeadDays": 17.6,
        "tokens": {
         "followed": [
@@ -274,7 +274,7 @@
        }
       },
       "robinhood_page": {
-       "eligible": 1136998,
+       "eligible": 1139075,
        "before": 0,
        "unknown": 21,
        "followed": 0,
@@ -309,7 +309,7 @@
        }
       },
       "robinhood_tradable": {
-       "eligible": 1136998,
+       "eligible": 1139075,
        "before": 0,
        "unknown": 6,
        "followed": 0,
@@ -329,11 +329,11 @@
        }
       },
       "kucoin": {
-       "eligible": 1136998,
+       "eligible": 1139075,
        "before": 0,
        "unknown": 0,
        "followed": 2,
-       "share": 0.000001759,
+       "share": 0.000001756,
        "medianLeadDays": 17.6,
        "tokens": {
         "followed": [
@@ -345,11 +345,11 @@
        }
       },
       "gate": {
-       "eligible": 1136998,
+       "eligible": 1139075,
        "before": 0,
        "unknown": 0,
        "followed": 3,
-       "share": 0.000002639,
+       "share": 0.000002634,
        "medianLeadDays": 16.6,
        "tokens": {
         "followed": [
@@ -362,7 +362,7 @@
        }
       },
       "kraken": {
-       "eligible": 1136998,
+       "eligible": 1139075,
        "before": 0,
        "unknown": 0,
        "followed": 0,
@@ -375,7 +375,7 @@
        }
       },
       "binance_futures": {
-       "eligible": 1136998,
+       "eligible": 1139075,
        "before": 0,
        "unknown": 0,
        "followed": 0,
@@ -388,7 +388,7 @@
        }
       },
       "upbit": {
-       "eligible": 1136998,
+       "eligible": 1139075,
        "before": 0,
        "unknown": 0,
        "followed": 0,
@@ -401,7 +401,7 @@
        }
       },
       "bithumb": {
-       "eligible": 1136998,
+       "eligible": 1139075,
        "before": 0,
        "unknown": 0,
        "followed": 0,
@@ -414,7 +414,7 @@
        }
       },
       "bitget": {
-       "eligible": 1136997,
+       "eligible": 1139074,
        "before": 1,
        "unknown": 0,
        "followed": 0,
@@ -432,14 +432,14 @@
     },
     {
      "days": 90,
-     "steps": 867553,
+     "steps": 876084,
      "outcomes": {
       "any": {
-       "eligible": 867552,
+       "eligible": 876083,
        "before": 1,
        "unknown": 15,
        "followed": 6,
-       "share": 0.000006916,
+       "share": 0.000006849,
        "medianLeadDays": 35.6,
        "tokens": {
         "followed": [
@@ -473,7 +473,7 @@
        }
       },
       "robinhood_page": {
-       "eligible": 867553,
+       "eligible": 876084,
        "before": 0,
        "unknown": 19,
        "followed": 0,
@@ -506,7 +506,7 @@
        }
       },
       "robinhood_tradable": {
-       "eligible": 867553,
+       "eligible": 876084,
        "before": 0,
        "unknown": 6,
        "followed": 0,
@@ -526,11 +526,11 @@
        }
       },
       "kucoin": {
-       "eligible": 867553,
+       "eligible": 876084,
        "before": 0,
        "unknown": 0,
        "followed": 3,
-       "share": 0.000003458,
+       "share": 0.000003424,
        "medianLeadDays": 26.6,
        "tokens": {
         "followed": [
@@ -543,11 +543,11 @@
        }
       },
       "gate": {
-       "eligible": 867553,
+       "eligible": 876084,
        "before": 0,
        "unknown": 0,
        "followed": 6,
-       "share": 0.000006916,
+       "share": 0.000006849,
        "medianLeadDays": 47.2,
        "tokens": {
         "followed": [
@@ -563,7 +563,7 @@
        }
       },
       "kraken": {
-       "eligible": 867553,
+       "eligible": 876084,
        "before": 0,
        "unknown": 0,
        "followed": 0,
@@ -576,7 +576,7 @@
        }
       },
       "binance_futures": {
-       "eligible": 867553,
+       "eligible": 876084,
        "before": 0,
        "unknown": 0,
        "followed": 0,
@@ -589,7 +589,7 @@
        }
       },
       "upbit": {
-       "eligible": 867553,
+       "eligible": 876084,
        "before": 0,
        "unknown": 0,
        "followed": 0,
@@ -602,7 +602,7 @@
        }
       },
       "bithumb": {
-       "eligible": 867553,
+       "eligible": 876084,
        "before": 0,
        "unknown": 0,
        "followed": 0,
@@ -615,11 +615,11 @@
        }
       },
       "bitget": {
-       "eligible": 867552,
+       "eligible": 876083,
        "before": 1,
        "unknown": 0,
        "followed": 1,
-       "share": 0.000001153,
+       "share": 0.000001141,
        "medianLeadDays": 55.7,
        "tokens": {
         "followed": [
@@ -3556,8 +3556,8 @@
   },
   {
    "step": "aggregator",
-   "n": 202,
-   "undated": 1458,
+   "n": 205,
+   "undated": 1456,
    "unconfirmed": {
     "rows": 11,
     "tokens": [
@@ -3577,10 +3577,10 @@
    "windows": [
     {
      "days": 7,
-     "steps": 162,
+     "steps": 166,
      "outcomes": {
       "any": {
-       "eligible": 162,
+       "eligible": 166,
        "before": 0,
        "unknown": 0,
        "followed": 0,
@@ -3593,7 +3593,7 @@
        }
       },
       "robinhood_page": {
-       "eligible": 162,
+       "eligible": 166,
        "before": 0,
        "unknown": 0,
        "followed": 0,
@@ -3606,7 +3606,7 @@
        }
       },
       "robinhood_tradable": {
-       "eligible": 162,
+       "eligible": 166,
        "before": 0,
        "unknown": 0,
        "followed": 0,
@@ -3619,7 +3619,7 @@
        }
       },
       "kucoin": {
-       "eligible": 162,
+       "eligible": 166,
        "before": 0,
        "unknown": 0,
        "followed": 0,
@@ -3632,7 +3632,7 @@
        }
       },
       "gate": {
-       "eligible": 162,
+       "eligible": 166,
        "before": 0,
        "unknown": 0,
        "followed": 0,
@@ -3645,7 +3645,7 @@
        }
       },
       "kraken": {
-       "eligible": 162,
+       "eligible": 166,
        "before": 0,
        "unknown": 0,
        "followed": 0,
@@ -3658,7 +3658,7 @@
        }
       },
       "binance_futures": {
-       "eligible": 162,
+       "eligible": 166,
        "before": 0,
        "unknown": 0,
        "followed": 0,
@@ -3671,7 +3671,7 @@
        }
       },
       "upbit": {
-       "eligible": 162,
+       "eligible": 166,
        "before": 0,
        "unknown": 0,
        "followed": 0,
@@ -3684,7 +3684,7 @@
        }
       },
       "bithumb": {
-       "eligible": 162,
+       "eligible": 166,
        "before": 0,
        "unknown": 0,
        "followed": 0,
@@ -3697,7 +3697,7 @@
        }
       },
       "bitget": {
-       "eligible": 162,
+       "eligible": 166,
        "before": 0,
        "unknown": 0,
        "followed": 0,
@@ -4000,6 +4000,7 @@
     "0x0f2c5b7a7625c7b097759dd7165177d63fbb8b03",
     "0x10b5ca68a5509b93e6c8f62ed76a7086164f1f11",
     "0x11582724a2ff273b156a88e349b453c6c4288ab4",
+    "0x12d5ee7917ca430073c3a638ee1e6f0648a98a01",
     "0x14dad3f05f7e25ee79b780119db96baa6b30e7c0",
     "0x15b271d9012b5820fc42b1c495b4c1e206547de5",
     "0x176cde2a6ae48dc6af7c3b6fff52b3f15cdda6d2",
@@ -4015,6 +4016,7 @@
     "0x23acfab04106a21af0ae1643b74cfec3c9aac181",
     "0x28c5cf814cffca7a96a111c2e699b8ca8e78b304",
     "0x29fbaa3668e688c83fae9b5dd13cc3cfc097ccbf",
+    "0x2eb2849cde7957b86d0dfd4b59e450a9f9d15559",
     "0x303c2c6945ed73a4ed46fff5e0b309e78611a07d",
     "0x33e8a3e73bfeb324a40164730c3659827f2cd3e8",
     "0x3450598e419abb5609f60e4b2fda127ff0897777",
@@ -4048,6 +4050,7 @@
     "0x524988ccc8d7a23566e2fffb24b1b07e5aa2f134",
     "0x5266eeaff092d6136ab63d18b975a60a0cc0c8f7",
     "0x5614deffc4ed6e40f795fc79cdb415e52a6227e5",
+    "0x5dd89189769deb28e1e24fb8623e28856b6b5300",
     "0x616a037cc0fc9b32dc039112d9c8876045abbcd0",
     "0x616bcd920e1e1f354750bbaf2fb3b3fa3b4aae16",
     "0x6249519883b8d7ccf915dfcd6c0442984dae9d24",
@@ -4877,10 +4880,10 @@
     },
     {
      "days": 30,
-     "steps": 27,
+     "steps": 28,
      "outcomes": {
       "any": {
-       "eligible": 25,
+       "eligible": 26,
        "before": 2,
        "unknown": 1,
        "followed": 0,
@@ -4898,7 +4901,7 @@
        }
       },
       "robinhood_page": {
-       "eligible": 27,
+       "eligible": 28,
        "before": 0,
        "unknown": 3,
        "followed": 0,
@@ -4915,7 +4918,7 @@
        }
       },
       "robinhood_tradable": {
-       "eligible": 27,
+       "eligible": 28,
        "before": 0,
        "unknown": 2,
        "followed": 0,
@@ -4931,7 +4934,7 @@
        }
       },
       "kucoin": {
-       "eligible": 25,
+       "eligible": 26,
        "before": 2,
        "unknown": 0,
        "followed": 0,
@@ -4947,11 +4950,11 @@
        }
       },
       "gate": {
-       "eligible": 26,
+       "eligible": 27,
        "before": 1,
        "unknown": 0,
        "followed": 1,
-       "share": 0.03846,
+       "share": 0.03704,
        "medianLeadDays": 21.6,
        "tokens": {
         "followed": [
@@ -4964,7 +4967,7 @@
        }
       },
       "kraken": {
-       "eligible": 27,
+       "eligible": 28,
        "before": 0,
        "unknown": 0,
        "followed": 0,
@@ -4977,7 +4980,7 @@
        }
       },
       "binance_futures": {
-       "eligible": 27,
+       "eligible": 28,
        "before": 0,
        "unknown": 0,
        "followed": 0,
@@ -4990,7 +4993,7 @@
        }
       },
       "upbit": {
-       "eligible": 27,
+       "eligible": 28,
        "before": 0,
        "unknown": 0,
        "followed": 0,
@@ -5003,7 +5006,7 @@
        }
       },
       "bithumb": {
-       "eligible": 27,
+       "eligible": 28,
        "before": 0,
        "unknown": 0,
        "followed": 0,
@@ -5016,11 +5019,11 @@
        }
       },
       "bitget": {
-       "eligible": 27,
+       "eligible": 28,
        "before": 0,
        "unknown": 0,
        "followed": 1,
-       "share": 0.03704,
+       "share": 0.03571,
        "medianLeadDays": 7,
        "tokens": {
         "followed": [
@@ -5034,10 +5037,10 @@
     },
     {
      "days": 90,
-     "steps": 24,
+     "steps": 25,
      "outcomes": {
       "any": {
-       "eligible": 22,
+       "eligible": 23,
        "before": 2,
        "unknown": 1,
        "followed": 0,
@@ -5055,7 +5058,7 @@
        }
       },
       "robinhood_page": {
-       "eligible": 24,
+       "eligible": 25,
        "before": 0,
        "unknown": 3,
        "followed": 0,
@@ -5072,7 +5075,7 @@
        }
       },
       "robinhood_tradable": {
-       "eligible": 24,
+       "eligible": 25,
        "before": 0,
        "unknown": 2,
        "followed": 0,
@@ -5088,7 +5091,7 @@
        }
       },
       "kucoin": {
-       "eligible": 22,
+       "eligible": 23,
        "before": 2,
        "unknown": 0,
        "followed": 0,
@@ -5104,11 +5107,11 @@
        }
       },
       "gate": {
-       "eligible": 23,
+       "eligible": 24,
        "before": 1,
        "unknown": 0,
        "followed": 1,
-       "share": 0.04348,
+       "share": 0.04167,
        "medianLeadDays": 21.6,
        "tokens": {
         "followed": [
@@ -5121,7 +5124,7 @@
        }
       },
       "kraken": {
-       "eligible": 24,
+       "eligible": 25,
        "before": 0,
        "unknown": 0,
        "followed": 0,
@@ -5134,7 +5137,7 @@
        }
       },
       "binance_futures": {
-       "eligible": 24,
+       "eligible": 25,
        "before": 0,
        "unknown": 0,
        "followed": 0,
@@ -5147,7 +5150,7 @@
        }
       },
       "upbit": {
-       "eligible": 24,
+       "eligible": 25,
        "before": 0,
        "unknown": 0,
        "followed": 0,
@@ -5160,7 +5163,7 @@
        }
       },
       "bithumb": {
-       "eligible": 24,
+       "eligible": 25,
        "before": 0,
        "unknown": 0,
        "followed": 0,
@@ -5173,11 +5176,11 @@
        }
       },
       "bitget": {
-       "eligible": 24,
+       "eligible": 25,
        "before": 0,
        "unknown": 0,
        "followed": 1,
-       "share": 0.04167,
+       "share": 0.04,
        "medianLeadDays": 7,
        "tokens": {
         "followed": [
@@ -19318,7 +19321,82 @@
    32,
    26,
    37,
-   30
+   30,
+   27,
+   30,
+   12,
+   18,
+   19,
+   28,
+   26,
+   12,
+   21,
+   35,
+   21,
+   18,
+   18,
+   16,
+   20,
+   19,
+   13,
+   8,
+   48,
+   10,
+   15,
+   9,
+   8,
+   18,
+   15,
+   20,
+   32,
+   24,
+   10,
+   16,
+   14,
+   18,
+   17,
+   11,
+   19,
+   20,
+   16,
+   23,
+   26,
+   24,
+   21,
+   29,
+   41,
+   34,
+   33,
+   41,
+   43,
+   40,
+   35,
+   61,
+   30,
+   28,
+   34,
+   40,
+   39,
+   39,
+   35,
+   30,
+   22,
+   33,
+   20,
+   45,
+   31,
+   130,
+   48,
+   31,
+   21,
+   13,
+   13,
+   10,
+   21,
+   19,
+   27,
+   33,
+   3
   ],
   "ends": [
    1779520644,
@@ -32991,7 +33069,82 @@
    1797118488,
    1797119689,
    1797120854,
-   1797121852
+   1797121958,
+   1797123093,
+   1797124284,
+   1797125514,
+   1797126724,
+   1797127889,
+   1797129084,
+   1797130256,
+   1797131487,
+   1797132743,
+   1797133932,
+   1797135181,
+   1797136446,
+   1797137565,
+   1797138721,
+   1797139900,
+   1797141106,
+   1797142331,
+   1797143550,
+   1797144749,
+   1797145942,
+   1797147128,
+   1797148348,
+   1797149477,
+   1797150632,
+   1797151755,
+   1797152922,
+   1797154141,
+   1797155391,
+   1797156622,
+   1797157857,
+   1797159045,
+   1797160248,
+   1797161469,
+   1797162660,
+   1797163815,
+   1797164956,
+   1797166118,
+   1797167288,
+   1797168481,
+   1797169636,
+   1797170787,
+   1797171952,
+   1797173083,
+   1797174146,
+   1797175223,
+   1797176342,
+   1797177397,
+   1797178473,
+   1797179568,
+   1797180626,
+   1797181772,
+   1797182930,
+   1797184114,
+   1797185263,
+   1797186402,
+   1797187563,
+   1797188768,
+   1797189941,
+   1797191118,
+   1797192330,
+   1797193582,
+   1797194783,
+   1797195995,
+   1797197177,
+   1797198295,
+   1797199349,
+   1797200414,
+   1797201560,
+   1797202689,
+   1797203766,
+   1797204922,
+   1797205999,
+   1797207045,
+   1797208089,
+   1797208442
   ]
  }
 }

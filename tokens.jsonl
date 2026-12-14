@@ -1827,3 +1827,5 @@
 {"token":"0xC44266F5D384AA8cb26afB8DF8c0977ddda41F59","symbol":"P0NS","name":"PONS","sources":["Robinhood Chain"],"observedAt":"2026-12-12T21:24:57.643Z"}
 {"token":"0x650Bf9154EdFB41Ad65e316be31Fe489CCc76eB0","symbol":"USDG","name":"United States Global Dollars Gold","sources":["Robinhood Chain"],"observedAt":"2026-12-12T21:25:05.521Z"}
 {"token":"0x06993AE1230d3755B54F25022028dAA66772Bc3D","symbol":"USDG","name":"United States Globall Dollars Gold","sources":["Robinhood Chain"],"observedAt":"2026-12-12T21:25:19.123Z"}
+{"token":"0x579bDAc1ae15e4156642e81cE1f64A35448C9911","symbol":"USDG","name":"Global Dollar","sources":["Robinhood Chain"],"observedAt":"2026-12-13T01:08:56.465Z"}
+{"token":"0x5dd89189769deB28E1e24fB8623e28856B6B5300","symbol":"TIDE","name":"Tidewell","sources":["CoinGecko"],"observedAt":"2026-12-13T10:43:27.376Z"}
