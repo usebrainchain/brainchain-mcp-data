@@ -1829,3 +1829,7 @@
 {"token":"0x06993AE1230d3755B54F25022028dAA66772Bc3D","symbol":"USDG","name":"United States Globall Dollars Gold","sources":["Robinhood Chain"],"observedAt":"2026-12-12T21:25:19.123Z"}
 {"token":"0x579bDAc1ae15e4156642e81cE1f64A35448C9911","symbol":"USDG","name":"Global Dollar","sources":["Robinhood Chain"],"observedAt":"2026-12-13T01:08:56.465Z"}
 {"token":"0x5dd89189769deB28E1e24fB8623e28856B6B5300","symbol":"TIDE","name":"Tidewell","sources":["CoinGecko"],"observedAt":"2026-12-13T10:43:27.376Z"}
+{"token":"0x9AA68a205954083361669187E79809b459658c14","symbol":"TGRD","name":"TensorGrid","sources":["CoinGecko"],"observedAt":"2026-12-14T08:43:29.919Z"}
+{"token":"0xB8118F2A4971091f693ce028332Ad9244d541D7a","symbol":"WT","name":"worldtrade","sources":["Robinhood Chain"],"observedAt":"2026-12-14T09:41:28.268Z"}
+{"token":"0x380b5636bBB7e534A88a190597F71f61687c1B8d","symbol":"BUY","name":"Buy Button","sources":["CoinGecko"],"observedAt":"2026-12-14T14:43:30.597Z"}
+{"token":"0x1aE8333C1414187d7ea01197b39A96017A791D12","symbol":"CHICKEN","name":"PumpChicken","sources":["Trust Wallet"],"observedAt":"2026-12-14T15:12:34.353Z"}
