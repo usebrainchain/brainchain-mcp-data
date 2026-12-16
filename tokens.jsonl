@@ -1833,3 +1833,7 @@
 {"token":"0xB8118F2A4971091f693ce028332Ad9244d541D7a","symbol":"WT","name":"worldtrade","sources":["Robinhood Chain"],"observedAt":"2026-12-14T09:41:28.268Z"}
 {"token":"0x380b5636bBB7e534A88a190597F71f61687c1B8d","symbol":"BUY","name":"Buy Button","sources":["CoinGecko"],"observedAt":"2026-12-14T14:43:30.597Z"}
 {"token":"0x1aE8333C1414187d7ea01197b39A96017A791D12","symbol":"CHICKEN","name":"PumpChicken","sources":["Trust Wallet"],"observedAt":"2026-12-14T15:12:34.353Z"}
+{"token":"0x7efa92fB3657d1fE086c5b178c3e6f1e7cDc2e19","symbol":"HOUND","name":"Dividend Hound","sources":["LI.FI"],"observedAt":"2026-12-15T08:57:36.720Z"}
+{"token":"0xe3a0Ab7b487d1C3f7c60A18DD14eeEAFD42F4F77","symbol":"NOSTRA","name":"Nostra","sources":["CoinGecko"],"observedAt":"2026-12-15T15:30:16.026Z"}
+{"token":"0xf4d035b51b9511a64e0C927fa484DDED73E3459E","symbol":"ARHUSDG","name":"Ample Robinhood USDG","sources":["LI.FI"],"observedAt":"2026-12-15T17:00:23.094Z"}
+{"token":"0x756A626544D90585fF9E5E6edEF5406a69b45C9c","symbol":"BAWSAQ","name":"BAWSAQ","sources":["LI.FI"],"observedAt":"2026-12-15T21:45:31.417Z"}
