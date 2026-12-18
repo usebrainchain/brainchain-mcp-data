@@ -1837,3 +1837,19 @@
 {"token":"0xe3a0Ab7b487d1C3f7c60A18DD14eeEAFD42F4F77","symbol":"NOSTRA","name":"Nostra","sources":["CoinGecko"],"observedAt":"2026-12-15T15:30:16.026Z"}
 {"token":"0xf4d035b51b9511a64e0C927fa484DDED73E3459E","symbol":"ARHUSDG","name":"Ample Robinhood USDG","sources":["LI.FI"],"observedAt":"2026-12-15T17:00:23.094Z"}
 {"token":"0x756A626544D90585fF9E5E6edEF5406a69b45C9c","symbol":"BAWSAQ","name":"BAWSAQ","sources":["LI.FI"],"observedAt":"2026-12-15T21:45:31.417Z"}
+{"token":"0x55b1939C3fC3CCf01303cdCF031de9Cbc8660BaE","symbol":"TIBBIR","name":"Ribbita","sources":["Robinhood Chain"],"observedAt":"2026-12-16T09:51:12.302Z"}
+{"token":"0x9376D74ef8B491874dBb9b99282906De24fdA51b","symbol":"CLAUDEX","name":"ClaudeX","sources":["Robinhood Chain"],"observedAt":"2026-12-16T11:47:23.231Z"}
+{"token":"0x2918b176d5B4665EFb5e5aDc68c4bC76b5dea43B","symbol":"CHUMP","name":"Chump Coin","sources":["Robinhood Chain"],"observedAt":"2026-12-16T16:02:43.033Z"}
+{"token":"0xD8d6B4f403145726d0ad3398F0f581Dd8CbeaEbD","symbol":"D K NG","name":"D K NG","sources":["Robinhood Chain"],"observedAt":"2026-12-16T18:53:44.379Z"}
+{"token":"0xAC16AE4C13420BeC07c131f0Fa74D5E10Acf006c","symbol":"S P OΤ","name":"S P OΤ","sources":["Robinhood Chain"],"observedAt":"2026-12-16T19:19:22.678Z"}
+{"token":"0x25d3634c662e24186e8DABCE0B1c65a7c78D8A9B","symbol":"P O NS","name":"P O NS","sources":["Robinhood Chain"],"observedAt":"2026-12-17T04:12:11.029Z"}
+{"token":"0x51B3e51ebc6b6f3C6c1aa0760B5FA9F0bE0dd564","symbol":"USDG","name":"United State Global Dollar","sources":["Robinhood Chain"],"observedAt":"2026-12-17T05:53:18.473Z"}
+{"token":"0x556a14530Bf114dc78A72De71C00f3705A3356Aa","symbol":"FOREVER","name":"Forever","sources":["Robinhood Chain"],"observedAt":"2026-12-17T15:59:36.464Z"}
+{"token":"0x6b630a89cEa79DDDeE3d5695D9b4eda58652B3b5","symbol":"USDG","name":"United States Global Dollars Gold","sources":["Robinhood Chain"],"observedAt":"2026-12-17T16:01:15.356Z"}
+{"token":"0x2708aebcA02c3B13188543eD669fdd4B3d075F70","symbol":"MVON","name":"MovitOn Token","sources":["LI.FI"],"observedAt":"2026-12-17T18:08:01.699Z"}
+{"token":"0x12f8Cca1875B6CdfaF00f7Efde52A40C275Ab8d8","symbol":"MERD","name":"Meridian","sources":["LI.FI"],"observedAt":"2026-12-17T20:08:03.084Z"}
+{"token":"0xA2B38467e9B60C016d94977AD37F825dA4Cd3462","symbol":"ASSAY","name":"Assay Labs","sources":["LI.FI"],"observedAt":"2026-12-17T22:23:05.093Z"}
+{"token":"0xdb44179AE5b7d25EF913035E9408D44B630DA69B","symbol":"PONSHOUSE","name":"Pons House","sources":["LI.FI"],"observedAt":"2026-12-18T04:23:10.296Z"}
+{"token":"0x2BA18d61CA6188aE9c87e20dE94761AD5f532Ed4","symbol":"PLAYR","name":"FUNTICO","sources":["CoinGecko"],"observedAt":"2026-12-18T06:22:58.106Z"}
+{"token":"0x4b2979562Ed0EE032B60BEDc503550c7ab154728","symbol":"VVET","name":"Velvet","sources":["CoinGecko"],"observedAt":"2026-12-18T08:22:58.346Z"}
+{"token":"0x5631289ab786d476b087db3C3Da2f4d3659E8a83","symbol":"TORO","name":"TOROv2","sources":["CoinGecko"],"observedAt":"2026-12-18T08:22:58.346Z"}
