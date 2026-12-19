@@ -1853,3 +1853,5 @@
 {"token":"0x2BA18d61CA6188aE9c87e20dE94761AD5f532Ed4","symbol":"PLAYR","name":"FUNTICO","sources":["CoinGecko"],"observedAt":"2026-12-18T06:22:58.106Z"}
 {"token":"0x4b2979562Ed0EE032B60BEDc503550c7ab154728","symbol":"VVET","name":"Velvet","sources":["CoinGecko"],"observedAt":"2026-12-18T08:22:58.346Z"}
 {"token":"0x5631289ab786d476b087db3C3Da2f4d3659E8a83","symbol":"TORO","name":"TOROv2","sources":["CoinGecko"],"observedAt":"2026-12-18T08:22:58.346Z"}
+{"token":"0x11d3C6835adAf92dAD90A4A757524abC2De383E6","symbol":"E/OPT","name":"Effective Optimism","sources":["Robinhood Chain"],"observedAt":"2026-12-18T15:23:24.957Z"}
+{"token":"0x3FcD140c68d067c6a71Ca328A90FE8D688B81e18","symbol":"SI","name":"Shiba Inu","sources":["LI.FI"],"observedAt":"2026-12-18T22:48:23.533Z"}
