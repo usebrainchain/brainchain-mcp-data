@@ -1855,3 +1855,6 @@
 {"token":"0x5631289ab786d476b087db3C3Da2f4d3659E8a83","symbol":"TORO","name":"TOROv2","sources":["CoinGecko"],"observedAt":"2026-12-18T08:22:58.346Z"}
 {"token":"0x11d3C6835adAf92dAD90A4A757524abC2De383E6","symbol":"E/OPT","name":"Effective Optimism","sources":["Robinhood Chain"],"observedAt":"2026-12-18T15:23:24.957Z"}
 {"token":"0x3FcD140c68d067c6a71Ca328A90FE8D688B81e18","symbol":"SI","name":"Shiba Inu","sources":["LI.FI"],"observedAt":"2026-12-18T22:48:23.533Z"}
+{"token":"0x5a300E975d04Fc8BF883eB145B1bA9116E7e95be","symbol":"N V DА","name":"N V DА","sources":["Robinhood Chain"],"observedAt":"2026-12-19T10:28:56.422Z"}
+{"token":"0xb1D3ea3466D3b0598d2f7A308840965A3b771e18","symbol":"CALYPSO","name":"Calypso","sources":["LI.FI"],"observedAt":"2026-12-19T12:58:33.248Z"}
+{"token":"0x488e2052B3ce896a24a1726183983b9C27A8Cc11","symbol":"P O NS","name":"P O NS","sources":["Robinhood Chain"],"observedAt":"2026-12-19T16:04:47.555Z"}
