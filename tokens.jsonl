@@ -1858,3 +1858,7 @@
 {"token":"0x5a300E975d04Fc8BF883eB145B1bA9116E7e95be","symbol":"N V DА","name":"N V DА","sources":["Robinhood Chain"],"observedAt":"2026-12-19T10:28:56.422Z"}
 {"token":"0xb1D3ea3466D3b0598d2f7A308840965A3b771e18","symbol":"CALYPSO","name":"Calypso","sources":["LI.FI"],"observedAt":"2026-12-19T12:58:33.248Z"}
 {"token":"0x488e2052B3ce896a24a1726183983b9C27A8Cc11","symbol":"P O NS","name":"P O NS","sources":["Robinhood Chain"],"observedAt":"2026-12-19T16:04:47.555Z"}
+{"token":"0x3Be5596288F797e5C7e7ED1CE625b0DEe3590cAf","symbol":"GLC","name":"Goldcoin","sources":["CoinGecko"],"observedAt":"2026-12-20T08:23:05.099Z"}
+{"token":"0x985b409bf89848611645F784f047e8408D1Ae9B5","symbol":"AMERICA","name":"America First","sources":["LI.FI"],"observedAt":"2026-12-20T11:53:47.051Z"}
+{"token":"0x5Be29Ba60B02e87E50c50b7A75b28Cba204AB986","symbol":"LEEWAY","name":"Leeway","sources":["CoinGecko"],"observedAt":"2026-12-20T12:23:05.572Z"}
+{"token":"0x5cf4D0F64B2a4FF79775a5a4c63308fe20B76022","symbol":"TNUSD","name":"TenterUSD","sources":["Trust Wallet"],"observedAt":"2026-12-20T14:09:07.295Z"}
