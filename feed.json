@@ -6,6 +6,90 @@
  "description": "Dated public steps of Robinhood Chain tokens, and the venues that listed them, as the BrainChain MCP records them.",
  "items": [
   {
+   "id": "da0e333fc79dd83cd1eb1f4992259a87",
+   "title": "DKNG (0x0ef754390Ff70Ee1F2326B3be86f3E51BD0e425c): a market maker's multisig queuing one of its pools",
+   "content_text": "Robinhood Chain. Public from 2026-12-18T17:28:08.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0xeb5fd6ee3ae8a792057c86d365d23b0d4f152594dc7e2c1ef358a9eac936e660",
+   "date_published": "2026-12-22T00:30:13.862Z"
+  },
+  {
+   "id": "a2a5cf528a1b7f55dab59f1d43aa807d",
+   "title": "USDG (0x1623515CDE56900C060e503eFF16c7357F03c8Df): a first Uniswap pool",
+   "content_text": "Uniswap v4. Public from 2026-12-21T07:34:08.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0xc81a646aa32b18fe7f9c90b7541f392bd3a870fcdca18c02b7d5e1c57d0e7997",
+   "date_published": "2026-12-22T00:30:13.862Z"
+  },
+  {
+   "id": "d116fa4be47ec7f07fffdc221b1da544",
+   "title": "DJT (0x1D11f0496982706C5e14A514D4E79F2e6BdE4516): a market maker's multisig queuing one of its pools",
+   "content_text": "Robinhood Chain. Public from 2026-12-18T14:58:15.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0x3403a3420ae6999295e4df7d5d857ad247d54c28947a1d33e0d0f173f593a87f",
+   "date_published": "2026-12-22T00:30:13.862Z"
+  },
+  {
+   "id": "73cce6099651b5a5d4231f8dd5974a06",
+   "title": "CRWV (0x5f10A1C971B69e47e059e1dC91901B59b3fB49C3): a market maker's multisig queuing one of its pools",
+   "content_text": "Robinhood Chain. Public from 2026-12-18T14:58:09.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0x1d9ac1771aae21784038b2c5b772e2be3265f947c1f93b62daccf5d8df1e559e",
+   "date_published": "2026-12-22T00:30:13.862Z"
+  },
+  {
+   "id": "2a04af0f52529e2338d5a642f6a9047c",
+   "title": "DPZ (0x999129F011665F03516186BbF1a61476BC531323): a market maker's multisig queuing one of its pools",
+   "content_text": "Robinhood Chain. Public from 2026-12-17T18:15:34.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0xe33c8b00909315b60c046a567fd568e985a4b2a2a8b9a3b557e9523cd9d3899b",
+   "date_published": "2026-12-22T00:30:13.862Z"
+  },
+  {
+   "id": "6837e31914e38a63b0b70aba03ec90af",
+   "title": "PEP (0x9B9C7ef9F0831DD4Af6dE6C525A04A792d577cC4): a market maker's multisig queuing one of its pools",
+   "content_text": "Robinhood Chain. Public from 2026-12-17T18:15:17.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0x9967cd28b5f931384c2987cbd85b8d2709e947ec4db2ec154db8a8f6242e8d09",
+   "date_published": "2026-12-22T00:30:13.862Z"
+  },
+  {
+   "id": "592a900453cbc0230ed598d11e3a2513",
+   "title": "DASH (0x9cEEd531991D5C04c69A2497056c4b3e984Bca4d): a market maker's multisig queuing one of its pools",
+   "content_text": "Robinhood Chain. Public from 2026-12-17T18:15:28.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0x8787e9f4f34bd8ca111939306bac24d10b8fefbee4bcfbc80c73e4103ac1388e",
+   "date_published": "2026-12-22T00:30:13.862Z"
+  },
+  {
+   "id": "6ae7f62d3dc5e4ec9f68113803ae1e4e",
+   "title": "OMEGA (0xb08eFB3599B2fab3Df19CeF1009524fd168A8fa4): a first Uniswap pool",
+   "content_text": "Uniswap v4. Public from 2026-12-18T22:47:45.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0x25336ac20912c336c25476053cd77a3f7e984c82c967d7e3debfe266b0da6990",
+   "date_published": "2026-12-22T00:30:13.862Z"
+  },
+  {
+   "id": "91cec51b6a4ed362fe587560c8f02349",
+   "title": "AGI (0xB273604AF236A979AE5D2b9899aE5ef6A81a1E18): a first Uniswap pool",
+   "content_text": "Uniswap v4. Public from 2026-12-18T21:19:41.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0xb4891e41ff68c7255001580c01224464688224b8354f6df2f6145ba721a8c208",
+   "date_published": "2026-12-22T00:30:13.862Z"
+  },
+  {
+   "id": "4ee4e319440aea5b534238bd0b1b729d",
+   "title": "KO (0xd938E7a9DFC827151815F0caA2Da82dca01De137): a market maker's multisig queuing one of its pools",
+   "content_text": "Robinhood Chain. Public from 2026-12-17T18:15:23.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0x9af85fba67c93df185e48cda9104e42690e344bd786f63f342c62f4eda7ebdc8",
+   "date_published": "2026-12-22T00:30:13.862Z"
+  },
+  {
+   "id": "ef8bd1997a948a74854300f17add0965",
+   "title": "AGI (0xB273604AF236A979AE5D2b9899aE5ef6A81a1E18): LI.FI or CoinGecko listing it",
+   "content_text": "CoinGecko. Public from 2026-12-21T16:23:08.861Z.",
+   "url": "https://tokens.coingecko.com/robinhood/all.json",
+   "date_published": "2026-12-21T16:23:08.861Z"
+  },
+  {
+   "id": "3596111b9469c0d562f295f43e9adce7",
+   "title": "OMEGA (0xb08eFB3599B2fab3Df19CeF1009524fd168A8fa4): LI.FI or CoinGecko listing it",
+   "content_text": "CoinGecko. Public from 2026-12-21T08:23:07.969Z.",
+   "url": "https://tokens.coingecko.com/robinhood/all.json",
+   "date_published": "2026-12-21T08:23:07.969Z"
+  },
+  {
    "id": "73d14ea7b643e364071be74806bb93bc",
    "title": "GLC (0x3Be5596288F797e5C7e7ED1CE625b0DEe3590cAf): a first Uniswap pool",
    "content_text": "Uniswap v4. Public from 2026-12-18T19:07:38.000Z.",
@@ -620,90 +704,6 @@
    "content_text": "Robinhood Chain. Public from 2026-12-15T14:19:41.000Z.",
    "url": "https://robinhoodchain.blockscout.com/tx/0x02c36f50fab33512fab6f542683465f7d21f64bdeeb9a0125615052d466279ee",
    "date_published": "2026-12-15T14:19:51.803Z"
-  },
-  {
-   "id": "fa2bc65f7dab548e1001b20818d5c18e",
-   "title": "CMG (0x677406e6d47a78Dd9416Cad79D93f8551282e5f6): a market maker's multisig queuing one of its pools",
-   "content_text": "Robinhood Chain. Public from 2026-12-15T14:18:38.000Z.",
-   "url": "https://robinhoodchain.blockscout.com/tx/0x8ad4744395362fff759af76cf67462563aa2db59b8cb192f9459c143422f6404",
-   "date_published": "2026-12-15T14:19:50.588Z"
-  },
-  {
-   "id": "75db01ba16faef0a5fdc22bbba95b126",
-   "title": "SBUX (0x176CdE2a6ae48dC6aF7C3b6FFf52b3f15CDda6d2): a market maker's multisig queuing one of its pools",
-   "content_text": "Robinhood Chain. Public from 2026-12-15T14:16:35.000Z.",
-   "url": "https://robinhoodchain.blockscout.com/tx/0xa1595e79cfaadbc94b33801d015b07b57759308cbbc298ba5de228e08f42655f",
-   "date_published": "2026-12-15T14:17:44.235Z"
-  },
-  {
-   "id": "ce45e0135920a12788809a131ebdf085",
-   "title": "MNST (0x22D8e3B004288DA6Da60195A17031eba47d537E7): a market maker's multisig queuing one of its pools",
-   "content_text": "Robinhood Chain. Public from 2026-12-15T14:16:30.000Z.",
-   "url": "https://robinhoodchain.blockscout.com/tx/0x2fd2d6d8d0429fee3bd95eb65a2297f165d008511e2e45270e1495230fb15100",
-   "date_published": "2026-12-15T14:17:43.213Z"
-  },
-  {
-   "id": "9953af98d23b8743af868fa4739a8e03",
-   "title": "HOUND (0x7efa92fB3657d1fE086c5b178c3e6f1e7cDc2e19): LI.FI or CoinGecko listing it",
-   "content_text": "LI.FI. Public from 2026-12-15T08:57:36.720Z.",
-   "url": "https://li.quest/v1/tokens?chains=4663",
-   "date_published": "2026-12-15T08:57:36.720Z"
-  },
-  {
-   "id": "8fa4c2b7c454ba3f93494c717f88c2bd",
-   "title": "JACOB (0x3df3644BCF4cE0d993E18C86c3080e53bFea06F1): LI.FI or CoinGecko listing it",
-   "content_text": "LI.FI. Public from 2026-12-15T08:02:36.259Z.",
-   "url": "https://li.quest/v1/tokens?chains=4663",
-   "date_published": "2026-12-15T08:02:36.259Z"
-  },
-  {
-   "id": "d9665231718abdb878233af0c0c6ebd9",
-   "title": "CHICKEN (0x1aE8333C1414187d7ea01197b39A96017A791D12): a first Uniswap pool",
-   "content_text": "Uniswap v3. Public from 2026-12-10T16:53:05.000Z.",
-   "url": "https://robinhoodchain.blockscout.com/tx/0x7912f6c64a320b149281e32564bcdce0e9dc891875ca452927e5d964cfb138be",
-   "date_published": "2026-12-15T00:30:11.122Z"
-  },
-  {
-   "id": "be4eb20834218d142dbf9fae78cfe792",
-   "title": "BUY (0x380b5636bBB7e534A88a190597F71f61687c1B8d): a first Uniswap pool",
-   "content_text": "Uniswap v4. Public from 2026-10-13T17:18:42.000Z.",
-   "url": "https://robinhoodchain.blockscout.com/tx/0x942bff15bc5de1ec5f27b09f81b1b14a5df6f6bc4af892e39926c095a1c6b04a",
-   "date_published": "2026-12-15T00:30:11.122Z"
-  },
-  {
-   "id": "044eccf7978c4e0522e092dd47436afa",
-   "title": "TGRD (0x9AA68a205954083361669187E79809b459658c14): a first Uniswap pool",
-   "content_text": "Uniswap v4. Public from 2026-12-01T11:40:00.000Z.",
-   "url": "https://robinhoodchain.blockscout.com/tx/0x62fe974b059219eb226073d383a8ac2435316b367b852d5daca4b9880ace1a6c",
-   "date_published": "2026-12-15T00:30:11.122Z"
-  },
-  {
-   "id": "b907b26b6cc7c4bf34da40e25855484b",
-   "title": "WT (0xB8118F2A4971091f693ce028332Ad9244d541D7a): a first Uniswap pool",
-   "content_text": "Uniswap v4. Public from 2026-12-14T09:01:03.000Z.",
-   "url": "https://robinhoodchain.blockscout.com/tx/0x5370ed5d2baafe9401ee074fada7c72a9dff9567811f3725790b7133b9c129d6",
-   "date_published": "2026-12-15T00:30:11.122Z"
-  },
-  {
-   "id": "f2ecbb61a1943aa49df6f499a2009fcf",
-   "title": "CHICKEN (0x1aE8333C1414187d7ea01197b39A96017A791D12): a pull request adding it to Trust Wallet's or MetaMask's list",
-   "content_text": "Trust Wallet. Public from 2026-12-14T15:11:53.000Z.",
-   "url": "https://github.com/trustwallet/assets/pull/39150",
-   "date_published": "2026-12-14T15:12:34.353Z"
-  },
-  {
-   "id": "aa7e931b2ce436c9e60512e00a697981",
-   "title": "BUY (0x380b5636bBB7e534A88a190597F71f61687c1B8d): LI.FI or CoinGecko listing it",
-   "content_text": "CoinGecko. Public from 2026-12-14T14:43:30.597Z.",
-   "url": "https://tokens.coingecko.com/robinhood/all.json",
-   "date_published": "2026-12-14T14:43:30.597Z"
-  },
-  {
-   "id": "e8f309faf74613c25e72b86a7704f339",
-   "title": "MANY (0xa26992C4268A8a78a4d872FE4BDAD2Ed03aC287d): LI.FI or CoinGecko listing it",
-   "content_text": "LI.FI. Public from 2026-12-14T08:52:01.983Z.",
-   "url": "https://li.quest/v1/tokens?chains=4663",
-   "date_published": "2026-12-14T08:52:01.983Z"
   }
  ]
 }

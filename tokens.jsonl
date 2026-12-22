@@ -1862,3 +1862,6 @@
 {"token":"0x985b409bf89848611645F784f047e8408D1Ae9B5","symbol":"AMERICA","name":"America First","sources":["LI.FI"],"observedAt":"2026-12-20T11:53:47.051Z"}
 {"token":"0x5Be29Ba60B02e87E50c50b7A75b28Cba204AB986","symbol":"LEEWAY","name":"Leeway","sources":["CoinGecko"],"observedAt":"2026-12-20T12:23:05.572Z"}
 {"token":"0x5cf4D0F64B2a4FF79775a5a4c63308fe20B76022","symbol":"TNUSD","name":"TenterUSD","sources":["Trust Wallet"],"observedAt":"2026-12-20T14:09:07.295Z"}
+{"token":"0xb08eFB3599B2fab3Df19CeF1009524fd168A8fa4","symbol":"OMEGA","name":"Omega","sources":["CoinGecko"],"observedAt":"2026-12-21T08:23:07.969Z"}
+{"token":"0x1623515CDE56900C060e503eFF16c7357F03c8Df","symbol":"USDG","name":"United States Globall Dollars Grup","sources":["Robinhood Chain"],"observedAt":"2026-12-21T08:27:01.356Z"}
+{"token":"0xB273604AF236A979AE5D2b9899aE5ef6A81a1E18","symbol":"AGI","name":"Artificial Golden Intelligence","sources":["CoinGecko"],"observedAt":"2026-12-21T16:23:08.861Z"}

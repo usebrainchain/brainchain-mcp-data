@@ -5053,3 +5053,6 @@
 {"symbol":"BORRO","token":"0x98A690d82b4e3063652e9605d6Ac5E07Da20d326"}
 {"symbol":"USDC","token":"0xA7c43AF51a6d31Ca6b32df8c7dce94187937ccCc"}
 {"symbol":"USDC","token":"0x3D84af7A6C39dc09497C939B36Ed50d4757D420d"}
+{"symbol":"FRED","token":"0x844A972C9C7C466Bc0FCEc081c3dd81c1aee5498"}
+{"symbol":"JARVIS","token":"0x2A3De0bFd31B4Ff439f4d887F1aA4F8835d51e18"}
+{"symbol":"JUMBO","token":"0x1D8b896213136D3a76c0e69C4bc571c5B0051e18"}
