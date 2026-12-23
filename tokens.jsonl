@@ -1865,3 +1865,10 @@
 {"token":"0xb08eFB3599B2fab3Df19CeF1009524fd168A8fa4","symbol":"OMEGA","name":"Omega","sources":["CoinGecko"],"observedAt":"2026-12-21T08:23:07.969Z"}
 {"token":"0x1623515CDE56900C060e503eFF16c7357F03c8Df","symbol":"USDG","name":"United States Globall Dollars Grup","sources":["Robinhood Chain"],"observedAt":"2026-12-21T08:27:01.356Z"}
 {"token":"0xB273604AF236A979AE5D2b9899aE5ef6A81a1E18","symbol":"AGI","name":"Artificial Golden Intelligence","sources":["CoinGecko"],"observedAt":"2026-12-21T16:23:08.861Z"}
+{"token":"0xdEB9d1A78B20D25a4bC607c9097e1C6F04D21be6","symbol":"WALLET","name":"Robin Wallet","sources":["Robinhood Chain"],"observedAt":"2026-12-22T00:52:24.713Z"}
+{"token":"0x06c6f1b4F3D0820aed1748e44a75c25dbA237702","symbol":"W A L L EΤ","name":"W A L L EΤ","sources":["Robinhood Chain"],"observedAt":"2026-12-22T01:26:08.297Z"}
+{"token":"0x95b7E435E84513150C862E74764D5aAca261203c","symbol":"USDT","name":"Tether USD","sources":["Trust Wallet"],"observedAt":"2026-12-22T07:52:30.481Z"}
+{"token":"0x35124F26cB0Ed6c2D110c6D1dccBCeaB8dc76C57","symbol":"USDT","name":"Tether USD","sources":["Trust Wallet"],"observedAt":"2026-12-22T10:05:43.790Z"}
+{"token":"0x4bde63678fd959de7eD1B072166306c6c5431E18","symbol":"DOOGLE","name":"DOOGLE","sources":["CoinGecko"],"observedAt":"2026-12-22T14:35:53.587Z"}
+{"token":"0x8966f4867CE1244B3eeA88338F7055d17edfE576","symbol":"CSM","name":"Cashmere","sources":["CoinGecko"],"observedAt":"2026-12-22T14:35:53.587Z"}
+{"token":"0x807f574Ba1A79C357BeCe49a6e9B5DCA24F3eEaC","symbol":"STRAY","name":"House of Strays","sources":["LI.FI"],"observedAt":"2026-12-22T19:11:04.169Z"}
