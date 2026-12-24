@@ -68,3 +68,5 @@ token,outcome,venue,at,by,atFrom,match,unconfirmed,symbol,name,tradingStart,mark
 0x39dBED3a2bd333467115dE45665cC57F813C4571,robinhood_tradable,Robinhood,2026-12-10T15:04:19.838Z,,observed,name,,PONS,Pons,,,https://nummus.robinhood.com/currency_pairs/#PONS,2026-12-10T15:04:19.838Z,
 0xA25B2aB5E74227445177479216626cCfFc42019A,robinhood_page,Robinhood,,2026-11-19T09:20:49.454Z,,name,,PNUT,Peanut the Squirrel,,,https://robinhood.com/us/en/crypto/PNUT/,2026-11-19T09:20:49.454Z,true
 0xA25B2aB5E74227445177479216626cCfFc42019A,robinhood_tradable,Robinhood,,2026-11-19T09:20:49.849Z,,name,,PNUT,Peanut the Squirrel,,,https://nummus.robinhood.com/currency_pairs/#PNUT,2026-11-19T09:20:49.849Z,true
+0xA25B2aB5E74227445177479216626cCfFc42019A,gate,Gate,2024-11-05T14:00:00.000Z,,source,contract,,PNUT,Peanut the Squirrel,2024-11-05T14:00:00.000Z,,https://api.gateio.ws/api/v4/spot/currencies,2026-12-23T09:45:48.590Z,
+0x00000000eb7080CD447674962292248F3B6663B6,gate,Gate,2026-12-23T14:52:20.791Z,,observed,contract,,GT,GateToken,,,https://api.gateio.ws/api/v4/spot/currencies,2026-12-23T14:52:20.791Z,

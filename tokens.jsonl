@@ -1872,3 +1872,7 @@
 {"token":"0x4bde63678fd959de7eD1B072166306c6c5431E18","symbol":"DOOGLE","name":"DOOGLE","sources":["CoinGecko"],"observedAt":"2026-12-22T14:35:53.587Z"}
 {"token":"0x8966f4867CE1244B3eeA88338F7055d17edfE576","symbol":"CSM","name":"Cashmere","sources":["CoinGecko"],"observedAt":"2026-12-22T14:35:53.587Z"}
 {"token":"0x807f574Ba1A79C357BeCe49a6e9B5DCA24F3eEaC","symbol":"STRAY","name":"House of Strays","sources":["LI.FI"],"observedAt":"2026-12-22T19:11:04.169Z"}
+{"token":"0x33392b38EBcffdb00e8C10e7574a902d52273C1e","symbol":"S P CХ","name":"S P CХ","sources":["Robinhood Chain"],"observedAt":"2026-12-23T01:43:15.876Z"}
+{"token":"0x2Cca4045d04554D4b6F9771E6BADE402F05205f4","symbol":"ADAQ","name":"Avadaq","sources":["CoinGecko"],"observedAt":"2026-12-23T06:35:55.653Z"}
+{"token":"0xDFbB3961e4fb060eCE169811d8881591D6A9a5aE","symbol":"SHAREHOLDER","name":"The Shareholder","sources":["Robinhood Chain"],"observedAt":"2026-12-23T09:51:16.088Z"}
+{"token":"0x881A353bbbDCA04AC43A8ec2d550ea6FB01b6A19","symbol":"TRUMPCOIN","name":"Trump Coin","sources":["Robinhood Chain"],"observedAt":"2026-12-23T15:17:26.555Z"}
