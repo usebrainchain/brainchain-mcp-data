@@ -1876,3 +1876,5 @@
 {"token":"0x2Cca4045d04554D4b6F9771E6BADE402F05205f4","symbol":"ADAQ","name":"Avadaq","sources":["CoinGecko"],"observedAt":"2026-12-23T06:35:55.653Z"}
 {"token":"0xDFbB3961e4fb060eCE169811d8881591D6A9a5aE","symbol":"SHAREHOLDER","name":"The Shareholder","sources":["Robinhood Chain"],"observedAt":"2026-12-23T09:51:16.088Z"}
 {"token":"0x881A353bbbDCA04AC43A8ec2d550ea6FB01b6A19","symbol":"TRUMPCOIN","name":"Trump Coin","sources":["Robinhood Chain"],"observedAt":"2026-12-23T15:17:26.555Z"}
+{"token":"0xE033900241b602064422C6c9FAD4F0D347C29B48","symbol":"R D DΤ","name":"R D DΤ","sources":["Robinhood Chain"],"observedAt":"2026-12-24T14:32:34.632Z"}
+{"token":"0x75A52c3BE0e865a74F61867cfbad703Ca18401eC","symbol":"U S DG","name":"U S DG","sources":["Robinhood Chain"],"observedAt":"2026-12-24T14:44:58.470Z"}
