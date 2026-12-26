@@ -6,6 +6,13 @@
  "description": "Dated public steps of Robinhood Chain tokens, and the venues that listed them, as the BrainChain MCP records them.",
  "items": [
   {
+   "id": "3931a8c0187dad4962c133236e6e6bfc",
+   "title": "CLAN (0xCEbc0cFbc5DD0893A9E3B9D0f75b211DDf5934A0): LI.FI or CoinGecko listing it",
+   "content_text": "LI.FI. Public from 2026-12-25T19:31:51.394Z.",
+   "url": "https://li.quest/v1/tokens?chains=4663",
+   "date_published": "2026-12-25T19:31:51.394Z"
+  },
+  {
    "id": "d07edc56a07a7158937e83c97c83159f",
    "title": "HOPPY (0x834b31164b5e5F4a08B441D796aBB85f714bb7C1): LI.FI or CoinGecko listing it",
    "content_text": "LI.FI. Public from 2026-12-24T22:51:39.360Z.",
@@ -697,13 +704,6 @@
    "content_text": "Robinhood Chain. Public from 2026-08-31T13:20:33.000Z.",
    "url": "https://robinhoodchain.blockscout.com/tx/0xbd45415216ef4e1310e637a6955825048431039f8512cdcdad025114fe008d80",
    "date_published": "2026-12-17T12:57:10.223Z"
-  },
-  {
-   "id": "62ade524a9bbd1e22e699af8e8366eb8",
-   "title": "AI (0x2E8c31162b855A2ffa90F6F8634643Ad6F111e18): a market maker's multisig queuing one of its pools",
-   "content_text": "Robinhood Chain. Public from 2026-12-17T12:56:56.000Z.",
-   "url": "https://robinhoodchain.blockscout.com/tx/0x3d7eb21f074dc9874a6a4b319c90df4bd5ebb44ed1208751fda23659e370f629",
-   "date_published": "2026-12-17T12:57:07.931Z"
   }
  ]
 }
