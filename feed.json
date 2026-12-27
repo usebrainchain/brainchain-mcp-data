@@ -6,6 +6,34 @@
  "description": "Dated public steps of Robinhood Chain tokens, and the venues that listed them, as the BrainChain MCP records them.",
  "items": [
   {
+   "id": "8719db2e86c5f04ba7d0689477ba544c",
+   "title": "MOON (0x43c2B8eb5649ee8a34C06Ada6D797bb59FD81E2a): a first Uniswap pool",
+   "content_text": "Uniswap v4. Public from 2026-12-25T15:00:37.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0x927548dd9639c38153013f69186d7516815e8433d976142be7cdbb4a96ce21be",
+   "date_published": "2026-12-27T00:30:10.607Z"
+  },
+  {
+   "id": "1b8c70fc6f1a410275dffbf5e61fa1fd",
+   "title": "HEIST (0x747f575121848EEBcdaB78f78BdB24Ee99cE76bC): a first Uniswap pool",
+   "content_text": "Uniswap v4. Public from 2026-12-18T18:18:25.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0x885d4447732d61347666f837ef8ff510d176d53ef8b8b0628af120f04e8ac481",
+   "date_published": "2026-12-27T00:30:10.607Z"
+  },
+  {
+   "id": "af0c7d4beb5c7c084fa14f636faec08a",
+   "title": "HEIST (0x747f575121848EEBcdaB78f78BdB24Ee99cE76bC): a pull request adding it to Trust Wallet's or MetaMask's list",
+   "content_text": "MetaMask. Public from 2026-12-26T08:25:42.000Z.",
+   "url": "https://github.com/MetaMask/contract-metadata/pull/2169",
+   "date_published": "2026-12-26T08:26:44.201Z"
+  },
+  {
+   "id": "5944b5d7ceb4ab8da29bd790e738190f",
+   "title": "NAVEN (0xEafA804083A4886a9460b5B19557334A652bEBa8): LI.FI or CoinGecko listing it",
+   "content_text": "LI.FI. Public from 2026-12-26T01:56:54.978Z.",
+   "url": "https://li.quest/v1/tokens?chains=4663",
+   "date_published": "2026-12-26T01:56:54.978Z"
+  },
+  {
    "id": "3931a8c0187dad4962c133236e6e6bfc",
    "title": "CLAN (0xCEbc0cFbc5DD0893A9E3B9D0f75b211DDf5934A0): LI.FI or CoinGecko listing it",
    "content_text": "LI.FI. Public from 2026-12-25T19:31:51.394Z.",
@@ -676,34 +704,6 @@
    "content_text": "Robinhood Chain. Public from 2026-12-17T18:15:28.000Z.",
    "url": "https://robinhoodchain.blockscout.com/tx/0x8787e9f4f34bd8ca111939306bac24d10b8fefbee4bcfbc80c73e4103ac1388e",
    "date_published": "2026-12-17T18:15:54.789Z"
-  },
-  {
-   "id": "430768832f8c3c1d46875ac53f3fee55",
-   "title": "KO (0xd938E7a9DFC827151815F0caA2Da82dca01De137): a market maker's multisig queuing one of its pools",
-   "content_text": "Robinhood Chain. Public from 2026-12-17T18:15:23.000Z.",
-   "url": "https://robinhoodchain.blockscout.com/tx/0x9af85fba67c93df185e48cda9104e42690e344bd786f63f342c62f4eda7ebdc8",
-   "date_published": "2026-12-17T18:15:29.159Z"
-  },
-  {
-   "id": "3c4c274407c46ecb2b8e3f415cc89082",
-   "title": "PEP (0x9B9C7ef9F0831DD4Af6dE6C525A04A792d577cC4): a market maker's multisig queuing one of its pools",
-   "content_text": "Robinhood Chain. Public from 2026-12-17T18:15:17.000Z.",
-   "url": "https://robinhoodchain.blockscout.com/tx/0x9967cd28b5f931384c2987cbd85b8d2709e947ec4db2ec154db8a8f6242e8d09",
-   "date_published": "2026-12-17T18:15:27.712Z"
-  },
-  {
-   "id": "4d748d70a2f2f48763743df33fd0d19b",
-   "title": "MVON (0x2708aebcA02c3B13188543eD669fdd4B3d075F70): LI.FI or CoinGecko listing it",
-   "content_text": "LI.FI. Public from 2026-12-17T18:08:01.699Z.",
-   "url": "https://li.quest/v1/tokens?chains=4663",
-   "date_published": "2026-12-17T18:08:01.699Z"
-  },
-  {
-   "id": "efd0030e60ca7a38c8b6a784b1b80c8e",
-   "title": "PONS (0x39dBED3a2bd333467115dE45665cC57F813C4571): a market maker's multisig queuing one of its pools",
-   "content_text": "Robinhood Chain. Public from 2026-08-31T13:20:33.000Z.",
-   "url": "https://robinhoodchain.blockscout.com/tx/0xbd45415216ef4e1310e637a6955825048431039f8512cdcdad025114fe008d80",
-   "date_published": "2026-12-17T12:57:10.223Z"
   }
  ]
 }
