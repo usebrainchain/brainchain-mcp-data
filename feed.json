@@ -6,6 +6,27 @@
  "description": "Dated public steps of Robinhood Chain tokens, and the venues that listed them, as the BrainChain MCP records them.",
  "items": [
   {
+   "id": "893133a11fd5ac6ab345da9ede89e043",
+   "title": "222 (0x21Ed792De0Ebfa85c2f55FF45b2241C576727f7B): LI.FI or CoinGecko listing it",
+   "content_text": "LI.FI. Public from 2026-12-27T21:47:24.534Z.",
+   "url": "https://li.quest/v1/tokens?chains=4663",
+   "date_published": "2026-12-27T21:47:24.534Z"
+  },
+  {
+   "id": "e8756b951992692cb8f5d55eabc0eed9",
+   "title": "COOKWARE (0xdcc34bdD5D3C30237303b95D2F59cc29437b5c74): LI.FI or CoinGecko listing it",
+   "content_text": "LI.FI. Public from 2026-12-27T05:12:14.412Z.",
+   "url": "https://li.quest/v1/tokens?chains=4663",
+   "date_published": "2026-12-27T05:12:14.412Z"
+  },
+  {
+   "id": "5d7cbe080cd345114d1ca88d8f6def1d",
+   "title": "SENKAI (0x46cf2cA61505902a4410B3B4242d787cD4737777): LI.FI or CoinGecko listing it",
+   "content_text": "LI.FI. Public from 2026-12-27T00:37:11.091Z.",
+   "url": "https://li.quest/v1/tokens?chains=4663",
+   "date_published": "2026-12-27T00:37:11.091Z"
+  },
+  {
    "id": "8719db2e86c5f04ba7d0689477ba544c",
    "title": "MOON (0x43c2B8eb5649ee8a34C06Ada6D797bb59FD81E2a): a first Uniswap pool",
    "content_text": "Uniswap v4. Public from 2026-12-25T15:00:37.000Z.",
@@ -683,27 +704,6 @@
    "content_text": "LI.FI. Public from 2026-12-17T22:23:05.093Z.",
    "url": "https://li.quest/v1/tokens?chains=4663",
    "date_published": "2026-12-17T22:23:05.093Z"
-  },
-  {
-   "id": "8bafa851cb25dfbbce4a27b071038e98",
-   "title": "MERD (0x12f8Cca1875B6CdfaF00f7Efde52A40C275Ab8d8): LI.FI or CoinGecko listing it",
-   "content_text": "LI.FI. Public from 2026-12-17T20:08:03.084Z.",
-   "url": "https://li.quest/v1/tokens?chains=4663",
-   "date_published": "2026-12-17T20:08:03.084Z"
-  },
-  {
-   "id": "34cc3d88c05143ee55be399f6c76555f",
-   "title": "DPZ (0x999129F011665F03516186BbF1a61476BC531323): a market maker's multisig queuing one of its pools",
-   "content_text": "Robinhood Chain. Public from 2026-12-17T18:15:34.000Z.",
-   "url": "https://robinhoodchain.blockscout.com/tx/0xe33c8b00909315b60c046a567fd568e985a4b2a2a8b9a3b557e9523cd9d3899b",
-   "date_published": "2026-12-17T18:16:02.399Z"
-  },
-  {
-   "id": "9a47a0fca81ca417b902b47af59add7c",
-   "title": "DASH (0x9cEEd531991D5C04c69A2497056c4b3e984Bca4d): a market maker's multisig queuing one of its pools",
-   "content_text": "Robinhood Chain. Public from 2026-12-17T18:15:28.000Z.",
-   "url": "https://robinhoodchain.blockscout.com/tx/0x8787e9f4f34bd8ca111939306bac24d10b8fefbee4bcfbc80c73e4103ac1388e",
-   "date_published": "2026-12-17T18:15:54.789Z"
   }
  ]
 }
