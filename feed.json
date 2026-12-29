@@ -6,6 +6,55 @@
  "description": "Dated public steps of Robinhood Chain tokens, and the venues that listed them, as the BrainChain MCP records them.",
  "items": [
   {
+   "id": "807e682f5c4dcedcfda4f976f3fd9881",
+   "title": "UNIWALL (0x255979302fD6a5E2Ff6dce0D8b018F51e06e243A): a first Uniswap pool",
+   "content_text": "Uniswap v3. Public from 2026-11-11T06:55:20.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0x6b262dbdaab0552e83f585c786dc28aeca47b1c0e06c5da2aee7b46f50724f76",
+   "date_published": "2026-12-29T00:30:15.570Z"
+  },
+  {
+   "id": "5a81b2c3b2b518e9437e180bbbe90b27",
+   "title": "UNIWALL (0x255979302fD6a5E2Ff6dce0D8b018F51e06e243A): a first Uniswap pool",
+   "content_text": "Uniswap v4. Public from 2026-10-14T20:06:02.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0xc2c3c267bcf952c5278a4f6de62d75a8f7bb35dacfa2e9999f846fd49fafac0d",
+   "date_published": "2026-12-29T00:30:15.570Z"
+  },
+  {
+   "id": "0102a98d20211d1a2f97963336ff17ba",
+   "title": "BANKERS (0x9994Bfa979179aF4BB0fbcD7f2dF0D20a86637dE): a first Uniswap pool",
+   "content_text": "Uniswap v4. Public from 2026-10-15T22:56:17.000Z.",
+   "url": "https://robinhoodchain.blockscout.com/tx/0x58a343660329213965146b949ea3142474336e28e6709cc728b5c2b6e19b994c",
+   "date_published": "2026-12-29T00:30:15.570Z"
+  },
+  {
+   "id": "9aa1b803080fbb03b207934b4a210869",
+   "title": "BANKERS (0x9994Bfa979179aF4BB0fbcD7f2dF0D20a86637dE): LI.FI or CoinGecko listing it",
+   "content_text": "LI.FI. Public from 2026-12-28T23:42:41.328Z.",
+   "url": "https://li.quest/v1/tokens?chains=4663",
+   "date_published": "2026-12-28T23:42:41.328Z"
+  },
+  {
+   "id": "c3147e4ba76ba07af302a66e5f5d34a3",
+   "title": "GIVEST (0x0188DA44dCc9b6C9D0d80DE904c633c5ff227777): LI.FI or CoinGecko listing it",
+   "content_text": "LI.FI. Public from 2026-12-28T22:07:39.971Z.",
+   "url": "https://li.quest/v1/tokens?chains=4663",
+   "date_published": "2026-12-28T22:07:39.971Z"
+  },
+  {
+   "id": "a99cf641a7ce48821d1b6d923d81784e",
+   "title": "PNUT (0xA25B2aB5E74227445177479216626cCfFc42019A): LI.FI or CoinGecko listing it",
+   "content_text": "LI.FI. Public from 2026-12-28T05:02:29.619Z.",
+   "url": "https://li.quest/v1/tokens?chains=4663",
+   "date_published": "2026-12-28T05:02:29.619Z"
+  },
+  {
+   "id": "145482c2a341ec0b8f23c7ce48f00f20",
+   "title": "MEOW (0x75C8258eAa6d0f94b82951194191cA3efB0bCBe2): LI.FI or CoinGecko listing it",
+   "content_text": "LI.FI. Public from 2026-12-28T04:37:29.403Z.",
+   "url": "https://li.quest/v1/tokens?chains=4663",
+   "date_published": "2026-12-28T04:37:29.403Z"
+  },
+  {
    "id": "893133a11fd5ac6ab345da9ede89e043",
    "title": "222 (0x21Ed792De0Ebfa85c2f55FF45b2241C576727f7B): LI.FI or CoinGecko listing it",
    "content_text": "LI.FI. Public from 2026-12-27T21:47:24.534Z.",
@@ -655,55 +704,6 @@
    "content_text": "Uniswap v4. Public from 2026-09-04T13:36:05.000Z.",
    "url": "https://robinhoodchain.blockscout.com/tx/0xf768d62e19174d68634165b84a248d4e36c9964e29d467bd6f7945ca731b5d6d",
    "date_published": "2026-12-18T14:32:02.890Z"
-  },
-  {
-   "id": "4908c295424a45c4bf6475226ee6d7a8",
-   "title": "VOXEL (0xA01Bc586CD5F4f253BfAB4e44400c52dbC18bC50): LI.FI or CoinGecko listing it",
-   "content_text": "LI.FI. Public from 2026-12-18T13:43:16.711Z.",
-   "url": "https://li.quest/v1/tokens?chains=4663",
-   "date_published": "2026-12-18T13:43:16.711Z"
-  },
-  {
-   "id": "8421ff2f00484dd6a4ab6cec3375f10b",
-   "title": "VVET (0x4b2979562Ed0EE032B60BEDc503550c7ab154728): LI.FI or CoinGecko listing it",
-   "content_text": "CoinGecko. Public from 2026-12-18T08:22:58.346Z.",
-   "url": "https://tokens.coingecko.com/robinhood/all.json",
-   "date_published": "2026-12-18T08:22:58.346Z"
-  },
-  {
-   "id": "c4708313bab6f406eb146c737af67231",
-   "title": "TORO (0x5631289ab786d476b087db3C3Da2f4d3659E8a83): LI.FI or CoinGecko listing it",
-   "content_text": "CoinGecko. Public from 2026-12-18T08:22:58.346Z.",
-   "url": "https://tokens.coingecko.com/robinhood/all.json",
-   "date_published": "2026-12-18T08:22:58.346Z"
-  },
-  {
-   "id": "6f1a7eb035da5872ae5cc07bb932f01e",
-   "title": "PNUT (0xA25B2aB5E74227445177479216626cCfFc42019A): LI.FI or CoinGecko listing it",
-   "content_text": "CoinGecko. Public from 2026-12-18T08:22:58.346Z.",
-   "url": "https://tokens.coingecko.com/robinhood/all.json",
-   "date_published": "2026-12-18T08:22:58.346Z"
-  },
-  {
-   "id": "48bb7fc3abcc1d661e5df0b124d192be",
-   "title": "PLAYR (0x2BA18d61CA6188aE9c87e20dE94761AD5f532Ed4): LI.FI or CoinGecko listing it",
-   "content_text": "CoinGecko. Public from 2026-12-18T06:22:58.106Z.",
-   "url": "https://tokens.coingecko.com/robinhood/all.json",
-   "date_published": "2026-12-18T06:22:58.106Z"
-  },
-  {
-   "id": "3e52589531b4fe12f4a5c67318328ccf",
-   "title": "PONSHOUSE (0xdb44179AE5b7d25EF913035E9408D44B630DA69B): LI.FI or CoinGecko listing it",
-   "content_text": "LI.FI. Public from 2026-12-18T04:23:10.296Z.",
-   "url": "https://li.quest/v1/tokens?chains=4663",
-   "date_published": "2026-12-18T04:23:10.296Z"
-  },
-  {
-   "id": "794ffddcabd7125db7aaac4283a6917f",
-   "title": "ASSAY (0xA2B38467e9B60C016d94977AD37F825dA4Cd3462): LI.FI or CoinGecko listing it",
-   "content_text": "LI.FI. Public from 2026-12-17T22:23:05.093Z.",
-   "url": "https://li.quest/v1/tokens?chains=4663",
-   "date_published": "2026-12-17T22:23:05.093Z"
   }
  ]
 }

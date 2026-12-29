@@ -1880,3 +1880,5 @@
 {"token":"0x75A52c3BE0e865a74F61867cfbad703Ca18401eC","symbol":"U S DG","name":"U S DG","sources":["Robinhood Chain"],"observedAt":"2026-12-24T14:44:58.470Z"}
 {"token":"0x43c2B8eb5649ee8a34C06Ada6D797bb59FD81E2a","symbol":"MOON","name":"Moon Coin","sources":["Robinhood Chain"],"observedAt":"2026-12-26T05:08:47.988Z"}
 {"token":"0x747f575121848EEBcdaB78f78BdB24Ee99cE76bC","symbol":"HEIST","name":"Heist City","sources":["MetaMask"],"observedAt":"2026-12-26T08:26:44.201Z"}
+{"token":"0x255979302fD6a5E2Ff6dce0D8b018F51e06e243A","symbol":"UNIWALL","name":"Uniwall","sources":["Robinhood Chain"],"observedAt":"2026-12-28T10:16:13.928Z"}
+{"token":"0x9994Bfa979179aF4BB0fbcD7f2dF0D20a86637dE","symbol":"BANKERS","name":"Bankers in Control","sources":["LI.FI"],"observedAt":"2026-12-28T23:42:41.328Z"}
